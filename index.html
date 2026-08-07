@@ -1,0 +1,1722 @@
+<!doctype html>
+<html lang="en" data-theme="comic" data-view="vertical">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Long Read">
+<meta name="theme-color" content="#08080B">
+<meta name="color-scheme" content="dark">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<title>The Long Read — a Batman reading chronology</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@400;500;600&family=Courier+Prime:wght@400;700&family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+/* ─── themes ─────────────────────────────────────────── */
+[data-theme="comic"]{
+  --bg:#08080B; --bg-glow:rgba(255,201,27,.10);
+  --surface:#15151E; --surface-2:#101017; --surface-3:#000;
+  --line:#25252F; --line-soft:#1B1B24;
+  --text:#E9E2CE; --text-2:#B0A996; --text-3:#7C7566;
+  --accent:#FFC91B; --accent-ink:#000; --danger:#C4142B; --ok:#5FBF7A;
+  --r:0px; --r-sm:0px; --shadow:none; --sheet-shadow:14px 14px 0 rgba(0,0,0,.65);
+  --dots:.030; --plate-dots:.26; --plate-stroke:3;
+  --fd:'Anton',Impact,sans-serif; --fb:'Barlow',system-ui,sans-serif;
+  --fc:'Barlow Condensed',system-ui,sans-serif; --fm:'Space Mono',monospace;
+  --tt:uppercase; --tr-d:-.02em; --tr-l:.14em; --fw-d:400; --fw-t:700;
+}
+[data-theme="modern"]{
+  --bg:#0A0B0E; --bg-glow:rgba(232,179,60,.07);
+  --surface:rgba(255,255,255,.038); --surface-2:rgba(255,255,255,.022); --surface-3:rgba(0,0,0,.35);
+  --line:rgba(255,255,255,.085); --line-soft:rgba(255,255,255,.05);
+  --text:#F3F4F6; --text-2:#A3A9B5; --text-3:#6C7280;
+  --accent:#E8B33C; --accent-ink:#0A0B0E; --danger:#F0596A; --ok:#4ADE80;
+  --r:16px; --r-sm:10px; --shadow:0 6px 28px rgba(0,0,0,.5);
+  --sheet-shadow:0 30px 90px rgba(0,0,0,.72);
+  --dots:0; --plate-dots:.10; --plate-stroke:0;
+  --fd:'Inter',system-ui,sans-serif; --fb:'Inter',system-ui,sans-serif;
+  --fc:'Inter',system-ui,sans-serif; --fm:'Inter',system-ui,sans-serif;
+  --tt:none; --tr-d:-.035em; --tr-l:.06em; --fw-d:800; --fw-t:600;
+}
+[data-theme="case"]{
+  --bg:#08080A; --bg-glow:rgba(255,212,0,.07);
+  --surface:#15171C; --surface-2:#1E2128; --surface-3:#000;
+  --line:rgba(233,228,214,.30); --line-soft:rgba(233,228,214,.15);
+  --news:#E9E4D6;
+  --text:#E9E4D6; --text-2:#B9B5A8; --text-3:#8C8A83;
+  --accent:#FFD400; --accent-ink:#000; --danger:#C8102E; --ok:#5FBF7A;
+  --r:0px; --r-sm:0px; --shadow:5px 5px 0 #000; --sheet-shadow:12px 12px 0 #C8102E;
+  --dots:.05; --plate-dots:.28; --plate-stroke:4;
+  --fd:'Anton',Impact,Haettenschweiler,sans-serif;
+  --fb:'Barlow Condensed','Arial Narrow',sans-serif;
+  --fc:'Barlow Condensed','Arial Narrow',sans-serif;
+  --fm:'Courier Prime','Courier New',monospace;
+  --tt:uppercase; --tr-d:.01em; --tr-l:.15em; --fw-d:400; --fw-t:700;
+}
+
+/* ─── reset + fit ────────────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{max-width:100%;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+:root{-webkit-tap-highlight-color:transparent}
+button,.entry,.hcard{touch-action:manipulation}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:var(--fb);font-size:15px;line-height:1.55;
+  min-height:100dvh;overflow-wrap:anywhere;
+  background-image:
+    radial-gradient(ellipse 90% 40% at 50% -8%, var(--bg-glow), transparent 62%),
+    radial-gradient(rgba(255,255,255,var(--dots)) 1px, transparent 1px);
+  background-size:auto, 5px 5px;background-attachment:fixed;
+}
+img,svg{max-width:100%}
+::selection{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--r-sm)}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;
+  padding-left:max(clamp(12px,3vw,22px), env(safe-area-inset-left));
+  padding-right:max(clamp(12px,3vw,22px), env(safe-area-inset-right));
+  padding-bottom:calc(90px + env(safe-area-inset-bottom));
+  padding-top:env(safe-area-inset-top)}
+
+/* ─── header ─────────────────────────────────────────── */
+header{padding:clamp(26px,5vw,46px) 0 16px}
+.masthead{display:flex;align-items:center;gap:clamp(14px,3vw,26px);flex-wrap:wrap}
+h1{
+  font-family:var(--fd);font-weight:var(--fw-d);
+  font-size:clamp(30px,7.2vw,64px);line-height:.9;
+  letter-spacing:var(--tr-d);text-transform:var(--tt);flex:1 1 200px;
+}
+h1 em{font-style:normal;color:var(--accent)}
+[data-theme="comic"] h1 em{display:block}
+[data-theme="modern"] h1{line-height:1.02}
+.tagline{
+  font-family:var(--fc);text-transform:var(--tt);letter-spacing:var(--tr-l);
+  font-size:12px;color:var(--text-3);margin-top:12px;max-width:56ch;line-height:1.75
+}
+.dial{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.dial svg{display:block;width:clamp(62px,14vw,84px);height:auto}
+[data-theme="comic"] .dial svg{filter:drop-shadow(0 0 16px rgba(255,201,27,.3))}
+.dial-num{font-family:var(--fd);font-weight:var(--fw-d);font-size:clamp(20px,4.4vw,28px);color:var(--accent);letter-spacing:var(--tr-d)}
+.dial-lab{font-family:var(--fm);font-size:9px;letter-spacing:var(--tr-l);color:var(--text-3);text-transform:uppercase}
+
+/* ─── toolbar ────────────────────────────────────────── */
+.bar{
+  display:flex;gap:8px;align-items:center;flex-wrap:wrap;
+  margin-top:22px;padding:9px;background:var(--surface-2);
+  border:1px solid var(--line);border-radius:var(--r)
+}
+[data-theme="modern"] .bar{backdrop-filter:blur(14px)}
+.search{
+  flex:1 1 180px;min-width:0;background:var(--surface-3);
+  border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:9px 12px;font-family:var(--fc);font-size:14.5px;letter-spacing:.02em
+}
+.search::placeholder{color:var(--text-3)}
+.seg{display:flex;background:var(--surface-3);border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;flex:0 0 auto}
+.seg button{
+  padding:8px 12px;font-family:var(--fc);font-size:11.5px;font-weight:var(--fw-t);
+  letter-spacing:var(--tr-l);text-transform:var(--tt);color:var(--text-3);white-space:nowrap
+}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.tog{
+  padding:8px 12px;border:1px solid var(--line);border-radius:var(--r-sm);
+  background:var(--surface-3);font-family:var(--fc);font-size:11.5px;
+  letter-spacing:var(--tr-l);text-transform:var(--tt);color:var(--text-3);white-space:nowrap
+}
+.tog[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.addbtn{
+  padding:8px 14px;background:var(--accent);color:var(--accent-ink);border-radius:var(--r-sm);
+  font-family:var(--fc);font-weight:700;font-size:11.5px;letter-spacing:var(--tr-l);
+  text-transform:var(--tt);white-space:nowrap
+}
+.addbtn:hover{filter:brightness(1.1)}
+.countline{font-family:var(--fm);font-size:10px;color:var(--text-3);letter-spacing:.06em;padding:9px 2px 0}
+
+/* ─── vertical timeline ──────────────────────────────── */
+[data-view="horizontal"] #vscroll{display:none}
+[data-view="vertical"] #hscroll{display:none}
+
+.phase{position:relative;padding-left:clamp(28px,6vw,48px);margin-top:38px}
+.phase::before{
+  content:'';position:absolute;left:clamp(6px,2vw,14px);top:2px;bottom:-38px;width:2px;
+  background:linear-gradient(180deg,var(--accent),transparent 92%);opacity:.55
+}
+.phase:last-of-type::before{bottom:24px}
+.ph-head{position:relative;margin-bottom:16px}
+.ph-num{font-family:var(--fm);font-size:9.5px;letter-spacing:var(--tr-l);color:var(--accent);text-transform:uppercase}
+.ph-title{font-family:var(--fd);font-weight:var(--fw-d);font-size:clamp(19px,4.2vw,30px);text-transform:var(--tt);letter-spacing:var(--tr-d);line-height:1.06;margin-top:3px}
+.ph-sub{font-family:var(--fc);color:var(--text-3);font-size:13px;letter-spacing:.03em;margin-top:4px}
+.ph-bar{height:3px;background:var(--line);margin-top:10px;max-width:260px;border-radius:99px;overflow:hidden}
+.ph-bar i{display:block;height:100%;background:var(--accent);transition:width .35s}
+
+.entry{
+  position:relative;display:flex;gap:12px;align-items:stretch;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:11px;margin-bottom:8px;cursor:pointer;
+  transition:transform .15s,border-color .15s,background .15s
+}
+.entry:hover{border-color:var(--accent);background:var(--surface-2)}
+[data-theme="comic"] .entry:hover{transform:translateX(3px)}
+[data-theme="modern"] .entry:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.entry.read{opacity:.72}
+.entry.read .e-title{color:var(--text-3)}
+.entry.essential{border-left:3px solid var(--accent)}
+[data-theme="modern"] .entry.essential{border-left-width:2px}
+
+.thumb{width:clamp(46px,11vw,60px);flex:0 0 auto;align-self:flex-start}
+.e-body{flex:1;min-width:0}
+.e-title{font-family:var(--fc);font-weight:var(--fw-t);font-size:clamp(15px,3.6vw,18.5px);letter-spacing:.005em;line-height:1.18;text-transform:var(--tt)}
+.e-meta{font-family:var(--fm);font-size:9.5px;color:var(--text-3);letter-spacing:.04em;margin-top:4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.e-meta b{color:var(--text-2);font-weight:400}
+.e-syn{font-size:13px;color:var(--text-2);margin-top:6px;line-height:1.5}
+.flag{font-family:var(--fc);font-size:9px;font-weight:700;letter-spacing:var(--tr-l);padding:1px 5px;border-radius:var(--r-sm);text-transform:uppercase}
+.flag.core{background:var(--accent);color:var(--accent-ink)}
+.flag.skip{background:var(--line);color:var(--text-3)}
+.flag.mine{background:var(--danger);color:#fff}
+
+.tick{
+  flex:0 0 auto;align-self:center;width:30px;height:30px;
+  border:2px solid var(--line);background:var(--surface-3);border-radius:var(--r-sm);
+  display:grid;place-items:center;transition:.15s
+}
+.tick:hover{border-color:var(--accent)}
+.tick svg{width:15px;height:15px;opacity:0;transform:scale(.5);transition:.18s}
+.entry.read .tick,.hcard.read .tick{border-color:var(--accent);background:var(--accent)}
+.entry.read .tick svg,.hcard.read .tick svg{opacity:1;transform:scale(1)}
+
+/* ─── horizontal timeline ────────────────────────────── */
+.hnav{display:flex;gap:6px;overflow-x:auto;padding:16px 0 10px;scrollbar-width:none}
+.hnav::-webkit-scrollbar{display:none}
+.hnav button{
+  flex:0 0 auto;padding:6px 11px;border:1px solid var(--line);border-radius:99px;
+  font-family:var(--fc);font-size:11px;letter-spacing:var(--tr-l);
+  text-transform:var(--tt);color:var(--text-3);white-space:nowrap
+}
+.hnav button:hover,.hnav button[aria-current="true"]{border-color:var(--accent);color:var(--accent)}
+
+.trackwrap{position:relative}
+.track{
+  display:flex;gap:clamp(20px,4vw,40px);overflow-x:auto;overflow-y:hidden;
+  scroll-snap-type:x proximity;padding:4px 2px 20px;
+  scrollbar-color:var(--accent) var(--line);scrollbar-width:thin
+}
+.track::-webkit-scrollbar{height:8px}
+.track::-webkit-scrollbar-track{background:var(--line-soft);border-radius:99px}
+.track::-webkit-scrollbar-thumb{background:var(--accent);border-radius:99px}
+.hphase{flex:0 0 auto;display:flex;flex-direction:column;scroll-snap-align:start}
+.hphase-head{border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:14px;max-width:420px}
+.hcards{display:flex;gap:clamp(10px,2vw,15px);align-items:flex-start}
+.hcard{
+  flex:0 0 auto;width:clamp(126px,34vw,164px);
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:8px;cursor:pointer;scroll-snap-align:start;
+  transition:transform .16s,border-color .16s
+}
+.hcard:hover{border-color:var(--accent);transform:translateY(-4px)}
+.hcard.read{opacity:.6}
+.hcard.essential{box-shadow:inset 3px 0 0 var(--accent)}
+.hcard .h-t{font-family:var(--fc);font-weight:var(--fw-t);font-size:12.5px;line-height:1.2;margin-top:8px;text-transform:var(--tt);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hcard .h-m{font-family:var(--fm);font-size:9px;color:var(--text-3);margin-top:4px}
+.hcard .h-f{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px}
+.arrow{
+  position:absolute;top:38%;width:38px;height:38px;border-radius:99px;
+  background:var(--surface);border:1px solid var(--line);color:var(--text);
+  display:grid;place-items:center;font-size:17px;z-index:3;backdrop-filter:blur(8px)
+}
+.arrow:hover{border-color:var(--accent);color:var(--accent)}
+.arrow.l{left:-6px}.arrow.r{right:-6px}
+@media (max-width:720px){.arrow{display:none}}
+
+/* ─── covers ─────────────────────────────────────────── */
+.cw{position:relative;line-height:0;border-radius:var(--r-sm);overflow:hidden}
+.cw svg{display:block;width:100%;height:auto}
+.cw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade .3s forwards}
+@keyframes fade{to{opacity:1}}
+.cw.pending::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(100deg,transparent 32%,rgba(255,255,255,.12) 50%,transparent 68%);
+  background-size:280% 100%;animation:sweep 1.3s linear infinite
+}
+@keyframes sweep{to{background-position:-180% 0}}
+.src-note{font-family:var(--fm);font-size:9px;letter-spacing:.08em;color:var(--text-3);text-transform:uppercase;margin-top:8px;text-align:center}
+
+.empty{padding:38px 16px;text-align:center;border:1px dashed var(--line);border-radius:var(--r);color:var(--text-3);font-family:var(--fc);letter-spacing:var(--tr-l)}
+
+/* ─── sheet ──────────────────────────────────────────── */
+.scrim{position:fixed;inset:0;background:rgba(4,4,6,.88);backdrop-filter:blur(5px);z-index:50;
+  display:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  padding:max(16px,env(safe-area-inset-top)) 12px calc(60px + env(safe-area-inset-bottom))}
+.scrim.on{display:block}
+.sheet{width:100%;max-width:740px;margin:0 auto;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r);position:relative;box-shadow:var(--sheet-shadow)}
+[data-theme="modern"] .sheet{background:#111318;backdrop-filter:blur(20px)}
+.sheet-top{display:flex;gap:20px;padding:20px;flex-wrap:wrap}
+.sheet-cover{width:clamp(130px,40vw,180px);flex:0 0 auto;position:relative;margin-inline:auto}
+.seal{position:absolute;right:2px;bottom:34px;width:92px;height:92px;transform:rotate(-13deg);pointer-events:none;opacity:0;transition:opacity .2s}
+.seal.on{opacity:1;animation:stamp .34s cubic-bezier(.2,1.6,.4,1)}
+@keyframes stamp{0%{transform:rotate(-13deg) scale(2.6);opacity:0}60%{opacity:1}100%{transform:rotate(-13deg) scale(1);opacity:1}}
+.seal .ring{fill:none;stroke:var(--danger);stroke-width:3}
+.seal text{font-family:'Bangers',var(--fd);fill:var(--danger);text-anchor:middle}
+[data-theme="modern"] .seal .ring{stroke-width:2}
+[data-theme="modern"] .seal text{font-family:var(--fd);font-weight:800}
+
+.sheet-info{flex:1 1 240px;min-width:0}
+.sheet-info h2{font-family:var(--fd);font-weight:var(--fw-d);font-size:clamp(21px,5vw,33px);text-transform:var(--tt);line-height:1.02;letter-spacing:var(--tr-d)}
+.by{font-family:var(--fc);color:var(--accent);letter-spacing:var(--tr-l);text-transform:var(--tt);font-size:12.5px;margin-top:7px}
+.stats{display:flex;margin:15px 0;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+.stat{flex:1;padding:8px 9px;border-right:1px solid var(--line);min-width:0}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:var(--fd);font-weight:var(--fw-d);font-size:17px;letter-spacing:var(--tr-d)}
+.stat span{font-family:var(--fm);font-size:8.5px;letter-spacing:.1em;color:var(--text-3);text-transform:uppercase}
+.sheet-syn{font-size:14.5px;line-height:1.62;color:var(--text-2)}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:13px}
+.tag{font-family:var(--fm);font-size:9px;letter-spacing:.08em;border:1px solid var(--line);border-radius:99px;padding:3px 8px;color:var(--text-3);text-transform:uppercase}
+.sheet-act{display:flex;gap:8px;flex-wrap:wrap;padding:0 20px 20px}
+.act{padding:10px 17px;border-radius:var(--r-sm);font-family:var(--fc);font-weight:700;letter-spacing:var(--tr-l);text-transform:var(--tt);font-size:12px;background:var(--accent);color:var(--accent-ink)}
+.act.ghost{background:none;border:1px solid var(--line);color:var(--text-3)}
+.act.ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+.similar{border-top:1px solid var(--line);padding:18px 20px 22px}
+.sim-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--fm);font-size:9.5px;letter-spacing:var(--tr-l);color:var(--accent);text-transform:uppercase;margin-bottom:13px}
+.spin{width:11px;height:11px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:99px;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sim-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:11px}
+.sim{text-align:left;min-width:0}
+.sim .cw{transition:transform .16s}
+.sim:hover .cw{transform:translateY(-4px)}
+.sim-t{font-family:var(--fc);font-size:12px;line-height:1.22;margin-top:7px;text-transform:var(--tt);font-weight:var(--fw-t)}
+.sim-w{font-family:var(--fm);font-size:8.5px;color:var(--text-3);margin-top:3px;line-height:1.4}
+.beyond{margin-top:18px}
+.brow{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:7px}
+.brow div{flex:1;min-width:0}
+.brow b{font-family:var(--fc);font-size:14px;font-weight:var(--fw-t);text-transform:var(--tt);display:block}
+.brow small{font-family:var(--fm);font-size:9px;color:var(--text-3);display:block;margin-top:3px;line-height:1.5}
+.brow button{flex:0 0 auto;padding:6px 11px;border:1px solid var(--accent);border-radius:var(--r-sm);color:var(--accent);font-family:var(--fc);font-size:10.5px;letter-spacing:var(--tr-l);text-transform:var(--tt)}
+.close{position:absolute;top:8px;right:10px;font-family:var(--fd);font-size:24px;color:var(--text-3);line-height:1;z-index:4;width:32px;height:32px;border-radius:99px}
+.close:hover{color:var(--danger)}
+
+/* ─── form ───────────────────────────────────────────── */
+.form{padding:20px}
+.form h2{font-family:var(--fd);font-weight:var(--fw-d);font-size:26px;text-transform:var(--tt);letter-spacing:var(--tr-d)}
+.form p{color:var(--text-3);font-size:13px;margin:4px 0 16px}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-family:var(--fm);font-size:9px;letter-spacing:var(--tr-l);color:var(--text-3);text-transform:uppercase;margin-bottom:5px}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--surface-3);border:1px solid var(--line);border-radius:var(--r-sm);padding:9px 11px;font-family:var(--fb);font-size:14px}
+.fg textarea{resize:vertical;min-height:60px}
+.frow{display:flex;gap:10px;flex-wrap:wrap}
+.frow .fg{flex:1 1 120px}
+.err{color:var(--danger);font-family:var(--fc);letter-spacing:.06em;font-size:13px;min-height:18px}
+
+footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--fm);font-size:9.5px;color:var(--text-3);letter-spacing:.05em}
+footer button{color:var(--text-3);text-decoration:underline;font-size:9.5px;font-family:var(--fm)}
+footer button:hover{color:var(--danger)}
+.toast{
+  position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(150%);
+  background:var(--accent);color:var(--accent-ink);padding:10px 18px;z-index:99;
+  border-radius:var(--r-sm);font-family:var(--fc);font-weight:700;letter-spacing:var(--tr-l);
+  text-transform:var(--tt);font-size:12px;transition:transform .28s;
+  max-width:calc(100vw - 28px);text-align:center
+}
+.toast.on{transform:translateX(-50%) translateY(0)}
+
+/* ─── case file: newsprint borders, hard red shadows, slab headers ─── */
+[data-theme="case"] body{font-size:17px;line-height:1.35}
+[data-theme="case"] h1{text-shadow:4px 4px 0 var(--danger),8px 8px 0 #000}
+[data-theme="case"] h1 em{color:var(--accent);text-shadow:4px 4px 0 #000;display:block}
+[data-theme="case"] .tagline{font-family:var(--fm);text-transform:none;letter-spacing:.01em;font-size:12px}
+[data-theme="case"] .bar{position:sticky;top:0;z-index:40;background:var(--bg);border:0;
+  border-bottom:3px solid var(--news);box-shadow:none;padding:14px 0 12px;border-radius:0}
+[data-theme="case"] .seg{border:2px solid var(--news)}
+[data-theme="case"] .seg button{border-right:2px solid rgba(233,228,214,.3)}
+[data-theme="case"] .seg button:last-child{border-right:0}
+[data-theme="case"] .addbtn,[data-theme="case"] .act{border:2px solid #000;box-shadow:4px 4px 0 var(--danger)}
+[data-theme="case"] .addbtn:active,[data-theme="case"] .act:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--danger)}
+[data-theme="case"] .act.ghost{border:2px solid var(--news);box-shadow:4px 4px 0 #000;color:var(--news)}
+
+[data-theme="case"] .phase::before{width:3px;background:var(--news);opacity:.35}
+[data-theme="case"] .ph-head{background:var(--news);color:#000;padding:10px 14px;border:3px solid #000;box-shadow:6px 6px 0 var(--danger);margin-bottom:22px}
+[data-theme="case"] .ph-title,[data-theme="case"] .ph-num{color:#000}
+[data-theme="case"] .ph-sub{color:#3A3A3A}
+[data-theme="case"] .ph-bar{background:#000;height:12px;border:2px solid #000;max-width:100%}
+
+/* the card is a panel with compartments, not a padded box */
+[data-theme="case"] .entry{padding:0;gap:0;border:3px solid var(--news);box-shadow:5px 5px 0 #000;margin-bottom:14px}
+[data-theme="case"] .entry:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #000;border-color:var(--news)}
+[data-theme="case"] .entry .thumb{width:64px;border-right:3px solid var(--news);background:#000;align-self:stretch}
+[data-theme="case"] .entry .thumb .cw,[data-theme="case"] .entry .thumb svg{height:100%}
+[data-theme="case"] .entry .e-body{padding:10px 13px}
+[data-theme="case"] .entry .tick{width:52px;height:auto;align-self:stretch;border:0;border-left:3px solid var(--news);background:var(--surface-2)}
+[data-theme="case"] .entry.essential{border-left:6px solid var(--accent)}
+[data-theme="case"] .e-meta{letter-spacing:.02em}
+
+[data-theme="case"] .hcard{border:3px solid var(--news);box-shadow:5px 5px 0 #000}
+[data-theme="case"] .hcard:hover{transform:translate(-2px,-3px);box-shadow:8px 8px 0 #000}
+[data-theme="case"] .hphase-head{border-bottom:3px solid var(--news)}
+[data-theme="case"] .hnav button{border:2px solid var(--line)}
+
+[data-theme="case"] .sheet{border:4px solid var(--news)}
+[data-theme="case"] .stats{border:3px solid var(--news)}
+[data-theme="case"] .stat{border-right:2px solid rgba(233,228,214,.18);background:var(--surface-2)}
+[data-theme="case"] .stat b{color:var(--accent)}
+[data-theme="case"] .tag{border-width:1.5px}
+[data-theme="case"] .brow{border:2px solid var(--line)}
+[data-theme="case"] .sim-t{font-weight:700}
+[data-theme="case"] .toast{border:2px solid #000;box-shadow:4px 4px 0 var(--danger)}
+[data-theme="case"] .seal .ring{stroke-width:3.5}
+
+/* case file: the actual type scale, not The Long Read's */
+[data-theme="case"] h1{font-size:clamp(40px,11vw,104px);line-height:.86;letter-spacing:.01em}
+[data-theme="case"] .tagline{font-family:var(--fm);font-size:12px;line-height:1.6;letter-spacing:.01em;text-transform:none}
+[data-theme="case"] .dial-num{font-size:30px}
+[data-theme="case"] .dial-lab{font-size:9.5px;letter-spacing:.18em}
+[data-theme="case"] .countline{font-size:10.5px;letter-spacing:.02em}
+[data-theme="case"] .search{font-size:15px}
+[data-theme="case"] .seg button,[data-theme="case"] .tog{font-size:10.5px;letter-spacing:.12em;padding:9px 11px}
+[data-theme="case"] .addbtn,[data-theme="case"] .act,[data-theme="case"] .toast{
+  font-family:var(--fd);font-weight:400;font-size:15px;letter-spacing:.06em;padding:9px 15px}
+[data-theme="case"] .ph-num{font-size:11px;letter-spacing:.28em}
+[data-theme="case"] .ph-title{font-size:clamp(22px,4.6vw,34px);line-height:1;letter-spacing:.01em}
+[data-theme="case"] .ph-sub{font-family:var(--fm);font-size:11px;letter-spacing:.05em;text-transform:none}
+[data-theme="case"] .e-title{font-family:var(--fd);font-weight:400;font-size:19px;line-height:1.06;letter-spacing:.005em}
+[data-theme="case"] .e-meta{font-size:10.5px;letter-spacing:.01em}
+[data-theme="case"] .e-syn{font-family:var(--fb);font-size:16px;line-height:1.45;color:var(--news)}
+[data-theme="case"] .entry .thumb{width:62px}
+[data-theme="case"] .entry .tick{width:54px}
+[data-theme="case"] .entry .e-body{padding:11px 12px}
+[data-theme="case"] .flag,[data-theme="case"] .tag{
+  font-family:var(--fm);font-size:9px;letter-spacing:.12em;padding:2px 5px;border-radius:0}
+[data-theme="case"] .tag{border-width:1.5px}
+[data-theme="case"] .h-t{font-family:var(--fd);font-weight:400;font-size:14px;line-height:1.06}
+[data-theme="case"] .h-m{font-size:9.5px}
+[data-theme="case"] .sheet-info h2{font-size:clamp(26px,5vw,38px);line-height:.98}
+[data-theme="case"] .by{font-family:var(--fm);font-size:11.5px;letter-spacing:.05em;text-transform:none}
+[data-theme="case"] .stat b{font-size:30px}
+[data-theme="case"] .stat span{font-size:9.5px;letter-spacing:.18em}
+[data-theme="case"] .sheet-syn{font-size:17.5px;line-height:1.45;color:var(--news)}
+[data-theme="case"] .sim-h{font-size:10px;letter-spacing:.24em}
+[data-theme="case"] .sim-grid{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}
+[data-theme="case"] .sim-t{font-family:var(--fb);font-weight:600;font-size:14px;line-height:1.1}
+[data-theme="case"] .sim-w{font-size:9.5px}
+[data-theme="case"] .src-note{font-size:9.5px;letter-spacing:.14em}
+[data-theme="case"] .form h2{font-size:26px}
+[data-theme="case"] .fg label{font-size:9.5px;letter-spacing:.18em}
+[data-theme="case"] footer{font-size:10.5px;letter-spacing:.02em}
+
+/* sync sheet */
+.sync-split{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.sync-split>div{flex:1 1 210px;min-width:0}
+.qrbox{flex:0 0 auto;background:#fff;padding:8px;border-radius:var(--r-sm);line-height:0}
+.qrbox svg{display:block;width:100%;height:auto;max-width:220px}
+.synclab{display:block;font-family:var(--fm);font-size:9px;letter-spacing:var(--tr-l);color:var(--text-3);text-transform:uppercase;margin-bottom:6px}
+.codebox{font-family:var(--fm);font-size:13px;line-height:1.7;letter-spacing:.06em;
+  background:var(--surface-3);border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:10px 12px;word-break:break-all;color:var(--accent);user-select:all}
+.syncbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.hintline{font-family:var(--fb);font-size:12.5px;color:var(--text-3);line-height:1.5;margin-top:10px}
+[data-theme="case"] .codebox{border:2px solid var(--news)}
+[data-theme="case"] .qrbox{border:3px solid var(--news);box-shadow:5px 5px 0 #000}
+
+@media (max-width:560px){
+  .e-syn{display:none}
+  .bar{gap:6px}
+  .seg button,.tog{padding:11px 10px;font-size:11px}
+  .tick{width:38px;height:38px}
+  .addbtn{padding:11px 14px}
+  .act{padding:13px 18px}
+  .close{width:40px;height:40px;font-size:28px}
+  .search{padding:11px 12px;font-size:16px}
+  .fg input,.fg select,.fg textarea{font-size:16px}
+  .hnav button{padding:9px 13px}
+  .sync-split{flex-direction:column}
+  .qrbox{align-self:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important;scroll-behavior:auto}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="masthead">
+    <h1>The Long <em>Read</em></h1>
+    <div class="dial">
+      <svg viewBox="0 0 112 112" aria-hidden="true">
+        <circle cx="56" cy="56" r="48" fill="none" stroke="currentColor" stroke-width="7" opacity=".14"/>
+        <circle id="dialArc" cx="56" cy="56" r="48" fill="none" stroke="var(--accent)" stroke-width="7"
+                stroke-dasharray="0 302" stroke-linecap="round" transform="rotate(-90 56 56)"/>
+        <g id="dialBat" fill="var(--accent)"></g>
+      </svg>
+      <div>
+        <div class="dial-num" id="dialPct">0%</div>
+        <div class="dial-lab">Complete</div>
+      </div>
+    </div>
+  </div>
+  <p class="tagline">A chronological Batman reading ledger — Year One to now, plus the Batfamily, the crossovers and the Elseworlds.</p>
+
+  <div class="bar">
+    <input class="search" id="q" type="search" placeholder="Search titles, creators, characters…" aria-label="Search">
+    <div class="seg" role="group" aria-label="Status filter">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="unread" aria-pressed="false">Unread</button>
+      <button data-filter="read" aria-pressed="false">Read</button>
+    </div>
+    <div class="seg" role="group" aria-label="Layout">
+      <button data-view="vertical" aria-pressed="true">List</button>
+      <button data-view="horizontal" aria-pressed="false">Track</button>
+    </div>
+    <div class="seg" role="group" aria-label="Theme">
+      <button data-theme-btn="comic" aria-pressed="true">Comic</button>
+      <button data-theme-btn="modern" aria-pressed="false">Modern</button>
+      <button data-theme-btn="case" aria-pressed="false">Case File</button>
+    </div>
+    <button class="tog" id="coreOnly" aria-pressed="false">Core only</button>
+    <button class="tog" id="realToggle" aria-pressed="true">Real covers</button>
+    <button class="tog" id="openSync">Sync</button>
+    <button class="addbtn" id="openAdd">+ Add</button>
+  </div>
+  <div class="countline" id="countline"></div>
+</header>
+
+<main>
+  <div id="vscroll"></div>
+  <div id="hscroll">
+    <div class="hnav" id="hnav"></div>
+    <div class="trackwrap">
+      <button class="arrow l" id="arrowL" aria-label="Scroll left">‹</button>
+      <div class="track" id="track" tabindex="0" role="region" aria-label="Horizontal timeline"></div>
+      <button class="arrow r" id="arrowR" aria-label="Scroll right">›</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span id="footStat"></span>
+  <span>Covers via Open Library where matched, generated plates otherwise.
+    <button id="refetch">Refetch covers</button> ·
+    <button id="reset">Clear progress</button>
+    <span id="covstatus" style="display:block;margin-top:6px;color:var(--text-3)"></span>
+  </span>
+</footer>
+</div>
+
+<div class="scrim" id="scrim"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const PHASES = [
+ ["Foundation","Before the Bat-timeline proper","#0E1730","#4E6FA8"],
+ ["Year One Era","The first years in the cowl","#2A1B10","#C9822E"],
+ ["The Batfamily Assembles","Robins, Batgirls, and the first losses","#0F2226","#2F9E8F"],
+ ["Knightfall Saga","Broken, replaced, rebuilt","#280A10","#C4142B"],
+ ["Gotham Falls / The JLA Years","Earthquake, exile, and the Big Seven","#241A0C","#D2843A"],
+ ["The Morrison Era","Damian arrives, Bruce falls, Dick takes over","#1C1030","#9B6BD6"],
+ ["New 52","Owls, Joker, and a rebooted family","#06222B","#22B0C9"],
+ ["Rebirth","King's five-year run and the wider Bat-line","#2A0C14","#E0334E"],
+ ["Modern Era","Joker War to the present day","#12232A","#4FC28E"],
+ ["Elseworlds & Alternates","Outside continuity — read whenever","#191919","#B8B0A0"],
+ ["Skippable","Logged for completeness. Not recommended.","#141416","#5A5A66"]
+];
+
+const RAW = [
+[0,"Crisis on Infinite Earths","Wolfman & Pérez",1985,12,"The multiverse collapses into one. Batman's role is small, but every later Crisis assumes you've read it.","event crossover jl cosmic",0],
+
+[1,"Batman: The Knight","Zdarsky & Di Giandomenico",2022,10,"Bruce's globe-spanning training years — every teacher, every failure, before the first flight over Gotham.","origin bruce ras training",0],
+[1,"Batman: Year One","Miller & Mazzucchelli",1987,4,"Year one of Batman and year one of Lieutenant Gordon, told in parallel. The foundation stone.","origin bruce gordon selina noir crime",1],
+[1,"Batman: Zero Year","Snyder & Capullo",2013,11,"The New 52 origin. The Riddler drowns Gotham in the dark and Bruce decides what the symbol means.","origin bruce riddler",0],
+[1,"Batman: The Man Who Laughs","Brubaker & Mahnke",2005,2,"Batman's first Joker case, picking up on the exact night Year One ended.","joker bruce gordon mystery",0],
+[1,"Batman: Shaman","O'Neil & Hannigan",1989,5,"An Alaskan ritual follows Bruce home. The opening arc of Legends of the Dark Knight.","bruce horror origin",0],
+[1,"Batman & the Monster Men","Matt Wagner",2005,6,"Hugo Strange's cannibal giants — Batman's first collision with the genuinely impossible.","bruce horror strange",0],
+[1,"Batman & the Mad Monk","Matt Wagner",2006,6,"A vampire cult in Gotham, and the end of Bruce's engagement to Julie Madison.","bruce horror",0],
+[1,"Batman: Venom","O'Neil & Hannigan",1991,5,"After failing to save a girl, Bruce takes a strength drug and can't stop. Bane's chemistry, years early.","bruce bane crime psych",0],
+[1,"Batman: Prey","Moench & Gulacy",1990,5,"Hugo Strange psychoanalyses the Batman on television and turns the city against him.","bruce strange psych mystery",0],
+[1,"Batman: Gothic","Morrison & Janson",1990,5,"A Faustian killer from Bruce's schooldays comes back to collect on a very old debt.","bruce horror mystery",0],
+[1,"Batman: Haunted Knight","Loeb & Sale",1993,3,"Three Halloween one-shots — the trial run that became The Long Halloween.","bruce horror mystery scarecrow",0],
+[1,"Batman: The Long Halloween","Loeb & Sale",1996,13,"A killer strikes on every holiday for a year while Gotham's mob dynasties are replaced by freaks.","bruce selina twoface gordon crime noir mystery",1],
+[1,"Catwoman: When in Rome","Loeb & Sale",2004,6,"Selina in Italy chasing her own parentage, running parallel to Dark Victory.","selina crime noir romance",0],
+[1,"Batman: Dark Victory","Loeb & Sale",1999,13,"The Hangman killings, Two-Face's rise, and a circus boy left standing over two graves.","bruce dick twoface crime noir origin",0],
+
+[2,"Robin: Year One","Dixon, Beatty & Martin",2000,4,"Dick's first year in the cape, ending in the failure that gets him benched.","dick origin batfam twoface",0],
+[2,"Batman: The Gauntlet","Dixon & Nolan",1997,1,"Bruce turns Dick loose to cross Gotham without being caught. One night, one test.","dick batfam",0],
+[2,"Batgirl: Year One","Dixon, Beatty & Martin",2003,9,"Barbara Gordon forces her way into a job nobody was going to offer her.","barbara origin batfam gordon",0],
+[2,"Batman: Tales of the Demon","O'Neil & Adams",1971,10,"The arrival of Ra's al Ghul, Talia, and the Lazarus Pit — the mythology that makes Damian possible.","ras talia bruce epic",0],
+[2,"Batman: Strange Apparitions","Englehart & Rogers",1977,8,"The run that set the modern template: Joker, Hugo Strange, and Silver St. Cloud.","bruce joker strange romance",0],
+[2,"Batman: Mad Love","Dini & Timm",1994,1,"How Dr Harleen Quinzel stopped being a psychiatrist. Still the definitive Harley story.","harley joker origin",0],
+[2,"Batman: Ego","Darwyn Cooke",2000,1,"Bruce argues with the Batman across one long night in the cave. Short and perfect.","bruce psych art",0],
+[2,"Justice League International Vol. 1–2","Giffen, DeMatteis & Maguire",1987,14,"Batman as the exasperated straight man in the funniest team book DC ever published.","jl bruce humor",0],
+[2,"Batman: The Cult","Starlin & Wrightson",1988,4,"Batman is captured, starved and brainwashed by a messianic preacher beneath the city.","bruce horror epic jason",0],
+[2,"Batman: Second Chances","Collins & Aparo",1987,6,"The street kid caught stealing the Batmobile's tyres becomes the second Robin.","jason origin batfam",0],
+[2,"Nightwing: Year One","Dixon & McDaniel",2005,6,"Fired as Robin, Dick works out who he is without Bruce's name on it.","dick origin batfam barbara",0],
+[2,"Batman: Ten Nights of the Beast","Starlin & Aparo",1988,4,"A Soviet assassin outclasses Batman for ten consecutive nights.","bruce crime",0],
+[2,"Batman: A Death in the Family","Starlin & Aparo",1988,4,"The Joker, a crowbar, and the reader phone-vote that killed Jason Todd.","jason joker ras batfam",1],
+[2,"Batman: The Killing Joke","Moore & Bolland",1988,1,"One bad day. Barbara shot, Gordon broken, and the Joker's origin left deliberately unreliable.","joker barbara gordon psych",1],
+[2,"Batman: A Lonely Place of Dying","Wolfman & Aparo",1989,5,"A kid works out Batman's identity and argues that the mission needs a Robin to stay sane.","tim dick origin batfam twoface",0],
+[2,"Robin: A Hero Reborn","Dixon & Lyle",1991,5,"Tim's solo trial by fire in Paris before he's allowed the suit.","tim batfam",0],
+[2,"Robin (Chuck Dixon ongoing)","Dixon & Grummett",1993,100,"Tim's long-running solo — school, Spoiler, and the making of the best detective in the family.","tim steph batfam streetlevel",0],
+[2,"Batman: Son of the Demon","Barr & Bingham",1987,1,"Bruce and Talia marry, briefly. A child follows, and DC spends twenty years pretending otherwise.","ras talia bruce damian romance",0],
+[2,"Batman: Sword of Azrael","O'Neil & Quesada",1992,4,"A programmed assassin inherits an ancient order — and, shortly, the cowl.","azrael bruce",0],
+[2,"Arkham Asylum: A Serious House on Serious Earth","Morrison & McKean",1989,1,"Batman walks into the asylum on April Fool's Day. Nightmare logic, painted in oils.","joker horror psych art",1],
+
+[3,"Batman: Knightfall Vol. 1","Moench, Dixon, Aparo & Nolan",1993,20,"Bane empties Arkham, lets the rogues exhaust Batman for months, then breaks his back.","bane bruce epic crossover",1],
+[3,"Batman: Knightquest","Dixon, Moench & Grant",1993,20,"Azrael wears the cowl and turns it lethal while Bruce learns to walk again.","azrael tim batfam crossover",0],
+[3,"Batman: KnightsEnd","Dixon, Moench & Grant",1994,13,"Bruce takes the mantle back the hard way, with Dick and Tim behind him.","azrael bruce dick tim batfam crossover",0],
+[3,"Batman: Prodigal","Dixon, Moench & Grant",1994,11,"Dick wears the cowl for the first time — on Bruce's terms, and he knows it.","dick batfam",0],
+[3,"Batman: Troika","Moench & Jones",1994,4,"Bruce's first real case back, against what's left of the KGBeast's network.","bruce crime",0],
+[3,"Zero Hour","Jurgens & Ordway",1994,5,"Time collapses and DC quietly patches its continuity.","event crossover jl",0],
+[3,"Birds of Prey: Of Like Minds","Simone & Benes",2003,6,"Oracle, Black Canary and Huntress build something that answers to nobody in a cowl.","barbara batfam streetlevel humor",0],
+[3,"Batman: Contagion","Dixon, Moench & Grant",1996,12,"A medieval plague burns through Gotham and the family can't punch it.","crossover batfam tim",0],
+[3,"Batman: Legacy","Dixon, Moench & Grant",1996,10,"Ra's al Ghul was behind the plague. The family goes after him.","ras crossover batfam bane",0],
+
+[4,"Batman: Cataclysm","Various",1998,19,"A 7.6 earthquake levels Gotham in a single afternoon.","crossover batfam epic",0],
+[4,"Batman: No Man's Land","Rucka, Gale, O'Neil & Dixon",1999,80,"The government writes Gotham off. Warlords carve it into territory. Batman comes back to take it street by street.","batfam epic cass barbara gordon crossover",1],
+[4,"Batgirl: Silent Running","Puckett & Scott",2000,9,"Cassandra Cain, raised as a living weapon and unable to read, learns to speak.","cass batfam origin",0],
+[4,"Batgirl: A Knight Alone","Puckett & Scott",2001,9,"Cass hunts her father, and the limits of what she's willing to become.","cass batfam",0],
+[4,"JLA: New World Order","Morrison & Porter",1997,4,"The Big Seven reassemble, with Batman as the terrifying human variable.","jl bruce cosmic",0],
+[4,"JLA: Rock of Ages","Morrison & Porter",1997,6,"Darkseid wins the future and Batman is the one who has to look at it.","jl darkseid cosmic bruce",0],
+[4,"JLA: World War III","Morrison & Porter",1999,5,"The League against a world-eating god, at full volume.","jl cosmic event",0],
+[4,"DC One Million","Morrison & Semeiks",1998,4,"The Justice Legion of the 853rd century drops in. Optional, but a great time.","jl cosmic event",0],
+[4,"JLA: Tower of Babel","Waid & Porter",2000,4,"Ra's al Ghul steals Batman's contingency plans for neutralising his own friends, and uses every one.","jl ras bruce mystery",1],
+[4,"Trinity","Matt Wagner",2003,3,"Batman, Superman and Wonder Woman meet properly for the first time. Self-contained.","jl bruce",0],
+[4,"Superman/Batman: Public Enemies","Loeb & McGuinness",2003,6,"President Luthor puts a bounty on both of them. Loud, funny, deeply readable.","jl bruce humor",0],
+[4,"Batman: War on Crime","Dini & Ross",1999,1,"An oversized painted one-shot about what Batman can and can't actually fix.","bruce art streetlevel",0],
+[4,"Batman: Officer Down","Various",2001,7,"Gordon is shot and the whole family closes ranks around the GCPD.","gordon batfam crossover crime",0],
+[4,"Joker: Last Laugh","Winick & Various",2001,6,"A Joker who believes he's dying infects the prison population with his own condition.","joker crossover jl",0],
+[4,"Batman: Bruce Wayne — Murderer?","Rucka, Brubaker & Various",2002,15,"Bruce is arrested for murder, and responds by deciding Bruce Wayne was always the disguise.","bruce batfam mystery crossover",0],
+[4,"Batman: Bruce Wayne — Fugitive","Rucka, Brubaker & Various",2002,15,"The family drags him back to being a person. The best Batfamily argument ever written.","bruce batfam mystery crossover dick tim",0],
+[4,"Batman: Hush","Loeb & Lee",2002,12,"Someone who knows Bruce intimately pulls every rogue's string at once, in the prettiest book on the shelf.","hush selina joker ras bruce mystery",1],
+[4,"Batman: Broken City","Azzarello & Risso",2003,6,"Hard-boiled noir. Batman at his ugliest, angriest and most human.","noir crime bruce",0],
+[4,"Batman: War Games","Various",2004,25,"A Batman contingency plan leaks and triggers a citywide gang war. Steph pays for it.","steph batfam crossover crime epic",0],
+[4,"Batman: War Crimes","Various",2005,4,"The fallout, the cover-up, and the argument the family never resolves.","steph batfam crossover",0],
+[4,"Batgirl (Stephanie Brown)","Bryan Q. Miller & Nguyen",2009,24,"Stephanie takes the cape without asking and is, to everyone's annoyance, brilliant at it.","steph barbara batfam humor",0],
+[4,"Identity Crisis","Meltzer & Morales",2004,7,"A murder inside the League's own families exposes what the heroes once did to villains' minds.","jl event mystery crossover",0],
+[4,"Countdown to Infinite Crisis","Various",2005,1,"Blue Beetle pulls the thread nobody wanted pulled.","jl event",0],
+[4,"The OMAC Project","Rucka & Jimenez",2005,6,"Brother Eye — Batman's own surveillance satellite — decides to solve the metahuman problem itself.","jl bruce event mystery",1],
+[4,"Infinite Crisis","Johns & Jiménez",2005,7,"The survivors of the old multiverse come back to judge what replaced them.","event crossover jl dick",0],
+[4,"52","Johns, Morrison, Rucka & Waid",2006,52,"One year of the DCU with no Superman, Batman or Wonder Woman in it.","event jl",0],
+[4,"Red Hood: The Lost Days","Winick & Nguyen",2010,6,"Between the grave and the red helmet — how Jason was put back together, and by whom.","jason ras talia origin",1],
+[4,"Batman: Under the Hood","Winick & Mahnke",2005,12,"A new crime lord knows every one of Batman's moves, because Batman taught him.","jason joker batfam crime",1],
+[4,"Batman Annual #25","Winick & Nguyen",2006,1,"The Lazarus Pit explanation for Jason's return, for completeness.","jason ras",0],
+[4,"Joker","Azzarello & Bermejo",2008,1,"The Joker's release from Arkham, seen entirely from the level of a nobody henchman.","joker crime noir art",0],
+[4,"Penguin: Pain and Prejudice","Hurwitz & Kudranski",2011,5,"Oswald Cobblepot as a small, mean, genuinely wounded man.","penguin crime psych",0],
+[4,"Batwoman: Elegy","Rucka & Williams III",2009,5,"Kate Kane's origin, drawn in page layouts nothing else on the shelf was attempting.","kate batfam art origin",0],
+
+[5,"Batman and Son","Morrison & Kubert",2006,4,"Talia hands Bruce a ten-year-old assassin and says he's yours.","damian ras talia bruce batfam",1],
+[5,"Batman: The Black Glove","Morrison & Williams III",2007,7,"Something older and better-funded than Batman has been arranging his life.","bruce mystery psych",0],
+[5,"Sinestro Corps War","Johns & Reis",2007,11,"A Green Lantern event. Read only as runway for Blackest Night.","cosmic event jl",0],
+[5,"Batman R.I.P.","Morrison & Daniel",2008,6,"A plan to dismantle Bruce Wayne psychologically — and the backup personality waiting underneath.","bruce joker epic psych",1],
+[5,"Final Crisis","Morrison & J.G. Jones",2008,7,"Darkseid wins. Batman fires the one bullet he swore he never would, and is unmade for it.","darkseid event crossover cosmic bruce",1],
+[5,"Batman: Battle for the Cowl","Tony Daniel",2009,3,"Who gets to be Batman. Nobody involved handles the question well.","dick jason tim damian batfam",0],
+[5,"Whatever Happened to the Caped Crusader?","Gaiman & Kubert",2009,2,"Batman's funeral, narrated by everyone who ever knew him, none of them agreeing.","bruce art psych selina",0],
+[5,"Batman and Robin (Morrison)","Morrison, Quitely & Stewart",2009,16,"Dick as a bright, warm Batman and Damian as a vicious Robin. Career-best work.","dick damian batfam humor",1],
+[5,"Batman: Streets of Gotham","Dini & Nguyen",2009,21,"Gotham at ground level while Dick holds the cowl. Great Zsasz and Hush material.","dick batfam crime hush",0],
+[5,"Batman: Gates of Gotham","Snyder, Higgins & Nguyen",2011,5,"The families who built Gotham, and what they buried in the foundations. Sets up the Owls.","dick damian mystery owls",0],
+[5,"Red Robin: The Grail","Yost & Pham",2009,6,"Tim, alone and disbelieved by everyone, goes looking for a living Bruce Wayne.","tim batfam ras mystery",0],
+[5,"Batman: The Black Mirror","Snyder & Jock",2011,11,"Dick as Batman, Gotham as something genuinely rotten. A modern high-water mark.","dick gordon horror mystery crime",1],
+[5,"Blackest Night","Johns & Reis",2009,8,"Every dead hero and villain in the DCU gets back up wearing a ring.","event cosmic crossover jl horror",0],
+[5,"Brightest Day","Johns & Tomasi",2010,26,"The aftermath of Blackest Night. Comfortably skippable.","event jl",0],
+[5,"Batman: The Return of Bruce Wayne","Morrison & Sprouse",2010,6,"Bruce claws his way forward through history, one era and one artist per issue.","bruce epic cosmic",0],
+[5,"Bruce Wayne: The Road Home","Various",2010,8,"Bruce tests each member of his family from the shadows before letting them know he's alive.","batfam dick tim damian",0],
+[5,"Batman Incorporated Vol. 1","Morrison & Paquette",2010,8,"Bruce stops hiding the money and franchises the Bat worldwide.","bruce epic jl batfam",0],
+[5,"Batman Incorporated: Leviathan Strikes!","Morrison & Burnham",2011,1,"The cliffhanger the reboot interrupted. Talia's move, revealed.","bruce talia batfam",0],
+[5,"Flashpoint","Johns & Kubert",2011,5,"Barry breaks time. Thomas Wayne is Batman and it is worse for everyone.","event crossover jl",0],
+
+[6,"Justice League: Origin","Johns & Lee",2011,6,"The rebooted first meeting. Batman and Green Lantern carry the whole thing.","jl bruce humor",0],
+[6,"Batman: The Court of Owls","Snyder & Capullo",2011,7,"A secret society has owned Gotham for longer than the Waynes have, and it wants the city back.","owls bruce mystery horror",1],
+[6,"Batman: The City of Owls","Snyder & Capullo",2012,6,"The Talons come for the city and for the Wayne name specifically.","owls bruce batfam",0],
+[6,"Batman and Robin: Born to Kill","Tomasi & Gleason",2011,8,"Bruce and Damian, father and son, learning each other from scratch. The heart of the era.","damian bruce batfam",1],
+[6,"Justice League: Throne of Atlantis","Johns & Reis",2012,7,"An Aquaman-led League event with a solid Batman throughline.","jl event",0],
+[6,"Batman: Death of the Family","Snyder & Capullo",2012,7,"The Joker comes back wearing his own cut-off face and goes after everyone Bruce trusts.","joker batfam horror dick tim damian",1],
+[6,"Batman Incorporated Vol. 2","Morrison & Burnham",2012,13,"Talia's war on Bruce, fought with Damian in the middle of it. He does not survive it.","damian talia bruce batfam epic",1],
+[6,"Batman and Robin: Requiem for Damian","Tomasi & Gleason",2013,6,"Grief, told across an almost entirely silent issue and then several loud ones.","damian bruce batfam psych",0],
+[6,"Robin Rises","Tomasi & Gleason",2014,7,"Bruce goes to Apokolips in a very large suit to get his son back.","damian bruce darkseid cosmic",0],
+[6,"Justice League: Trinity War","Johns & Various",2013,6,"Three Justice Leagues collide. Setup for Forever Evil.","jl event crossover",0],
+[6,"Forever Evil","Johns & Finch",2013,7,"The Crime Syndicate takes Earth and Batman ends up fighting alongside Lex Luthor.","jl event crossover bruce",0],
+[6,"Batman Eternal","Snyder, Tynion & Various",2014,52,"A year-long weekly that puts every single member of the family on the board at once.","batfam epic crossover tim steph barbara jason",1],
+[6,"Batgirl of Burnside","Fletcher, Stewart & Tarr",2014,12,"Barbara moves to the hipster district and the whole book gets redesigned around her.","barbara batfam humor",0],
+[6,"Gotham Academy","Cloonan, Fletcher & Kerschl",2014,18,"A boarding-school mystery on the edge of Gotham. Genuinely charming, totally standalone.","mystery humor streetlevel",0],
+[6,"Grayson","Seeley, King & Mikel Janín",2014,20,"Dick, publicly dead, working as a spy inside an organisation that wants the Bat's secrets.","dick batfam mystery",1],
+[6,"Batman: Endgame","Snyder & Capullo",2014,6,"The Joker as something that may be immortal, and may always have been here.","joker horror bruce batfam",1],
+[6,"Justice League: The Darkseid War","Johns & Fabok",2015,11,"Batman sits on the Mobius Chair and is briefly told everything. It does not help.","jl darkseid bruce cosmic",0],
+[6,"Batman: Superheavy","Snyder & Capullo",2015,6,"Jim Gordon in a mech Batsuit, doing the job by committee, while Bruce is gone.","gordon bruce",0],
+[6,"Batman: Bloom","Snyder & Capullo",2016,6,"The end of the Snyder/Capullo run, and a genuinely moving answer to why Bruce keeps going.","bruce gordon",0],
+[6,"We Are Robin","Bermejo & Carey",2015,12,"Gotham teenagers put on the R and take the streets themselves.","duke streetlevel batfam",0],
+[6,"Robin War","Various",2015,7,"The Court of Owls against every Robin at once, including the ones who aren't official.","damian tim jason duke owls batfam crossover dick",0],
+[6,"Robin: Son of Batman","Patrick Gleason",2015,13,"Damian goes back and undoes the Year of Blood, one atrocity at a time.","damian batfam",0],
+[6,"Batman & Robin Eternal","Snyder, Tynion & Various",2015,26,"A second weekly, built around a secret buried in Dick's years as Robin.","batfam cass steph dick jason tim epic crossover",0],
+[6,"Red Hood and the Outlaws Vol. 1–3","Lobdell & Rocafort",2011,20,"Jason, Starfire and Arsenal. Divisive, occasionally excellent.","jason batfam",0],
+
+[7,"Batman: I Am Gotham","King & Finch",2016,6,"Two new super-powered heroes want to replace Batman. It goes about as well as expected.","bruce duke",0],
+[7,"Batman: I Am Suicide","King & Mikel Janín",2016,6,"Batman assembles his own Suicide Squad to break into Bane's prison. Formally daring.","bane bruce selina",1],
+[7,"Batman: I Am Bane","King & David Finch",2017,5,"Bane comes to Gotham to take back the only thing he's ever cared about.","bane bruce batfam",0],
+[7,"Detective Comics: Rise of the Batmen","Tynion & Barrows",2016,50,"Batwoman trains an actual Bat-team — Tim, Cass, Steph, Clayface. Seven volumes of the best family writing in years.","batfam kate tim cass steph",1],
+[7,"Detective Comics: A Lonely Place of Living","Tynion & Martinez",2017,5,"Tim's return, fighting a future version of himself who's already given up.","tim batfam",0],
+[7,"Night of the Monster Men","Various",2016,6,"Hugo Strange's kaiju flatten Gotham. Slight, but a great family showcase.","strange batfam crossover",0],
+[7,"Batman and the Signal","Snyder, Patrick & Albuquerque",2018,3,"Duke Thomas takes the shift nobody else wanted: daylight.","duke batfam origin streetlevel",0],
+[7,"Nightwing: Better Than Batman","Seeley & Fernandez",2016,8,"Dick undercover inside the Parliament of Owls, with a partner he can't trust.","dick owls batfam",0],
+[7,"Super Sons","Tomasi & Jiménez",2017,16,"Damian and Jon Kent, ten-year-old rivals forced to work together. Genuinely funny.","damian humor batfam jl",0],
+[7,"Batman: The Button","King, Tomasi & Fabok",2017,4,"Batman and the Flash chase a smiley-face badge into the wrong universe.","event crossover bruce",0],
+[7,"Batman: The War of Jokes and Riddles","King & Finch",2017,7,"The Joker and the Riddler go to war and every rogue in Gotham has to pick a side.","joker riddler crime bruce",1],
+[7,"Red Hood and the Outlaws: Dark Trinity","Lobdell & Soy",2016,10,"Jason, Artemis and Bizarro. The Outlaws run that actually works.","jason batfam humor",0],
+[7,"Justice League: No Justice","Snyder & Various",2018,4,"A four-issue bridge into the Snyder League. Cosmic housekeeping.","jl event cosmic",0],
+[7,"Batman: The Wedding (Rules of Engagement → Bride or Burglar)","King, Janín & Various",2017,15,"Bruce proposes to Selina and the entire Bat-line holds its breath for a year.","selina romance bruce batfam",1],
+[7,"Dark Nights: Metal","Snyder & Capullo",2017,6,"The Dark Multiverse opens and seven nightmare Batmen come through it.","event crossover horror bruce jl",1],
+[7,"The Batman Who Laughs","Snyder & Jock",2018,7,"The worst of the seven, up close and unhurried.","joker horror bruce",0],
+[7,"Justice League: The Totality","Snyder & Cheung",2018,7,"The League against the Legion of Doom at maximum cosmic scale.","jl cosmic event",0],
+[7,"Batman: Cold Days","King & Daniel",2018,3,"Bruce serves on a jury and argues, methodically, against Batman's own evidence.","bruce psych gordon",1],
+[7,"Batman: Knightmares","King & Various",2019,6,"A sequence of dreams in no order. The boldest formal swing in the run.","bruce psych selina",0],
+[7,"Batman: City of Bane","King & Mikel Janín",2019,10,"Bane owns Gotham, the family is scattered, and Thomas Wayne is wearing the cowl.","bane batfam damian bruce selina",0],
+[7,"Batman and the Outsiders","Bryan Hill & Barrows",2019,17,"Black Lightning runs a training-focused team with Duke, Cass and a very reluctant Bruce.","batfam duke cass",0],
+[7,"Event Leviathan","Bendis & Maleev",2019,6,"A straight detective story with Batman, the Question and Lois Lane doing the work.","mystery jl bruce",0],
+[7,"Doomsday Clock","Johns & Gary Frank",2017,12,"Watchmen collides with the DC Universe. Slow, gorgeous, divisive.","event crossover jl",0],
+[7,"Heroes in Crisis","King & Mann",2018,9,"A massacre at a secret therapy retreat for heroes. Controversial, and referenced everywhere after.","event jl psych barbara",0],
+
+[8,"Batman: Their Dark Designs","Tynion & Jiménez",2020,9,"The Designer's decades-old plan surfaces, and Punchline arrives with it.","joker bruce selina mystery",0],
+[8,"Batman: The Joker War","Tynion & Jiménez",2020,7,"The Joker takes the Wayne fortune, the equipment and the city, all in one move.","joker batfam bruce crossover",1],
+[8,"Dark Nights: Death Metal","Snyder & Capullo",2020,7,"Perpetua, the Batman Who Laughs, and a continuity rebuilt from the wreckage.","event crossover cosmic jl horror",0],
+[8,"Infinite Frontier","Williamson & Various",2021,6,"The reset that puts the multiverse formally back on the table.","event jl",0],
+[8,"Batman: Three Jokers","Johns & Fabok",2020,3,"Batman, Barbara and Jason confront three Jokers. Beautiful, and widely argued about.","joker jason barbara art psych",0],
+[8,"Batman: Urban Legends #6 — 'Cheer'","Zdarsky & Nguyen",2021,1,"Bruce and Jason, finally having the conversation. Short and devastating.","jason bruce batfam psych",1],
+[8,"Task Force Z","Rosenberg & Various",2021,12,"Jason runs a squad of reanimated dead villains. Nastier and better than it sounds.","jason horror batfam",0],
+[8,"Batman: Fear State","Tynion & Various",2021,10,"Scarecrow's gas plus a surveillance state, with the whole family split across the city.","scarecrow batfam crossover barbara",0],
+[8,"Nightwing: Leaping into the Light","Tom Taylor & Redondo",2021,7,"Dick inherits a fortune and decides to fix Blüdhaven with it. Warm, funny, gorgeous.","dick batfam barbara humor",1],
+[8,"Batgirls","Cloonan, Conrad & Corona",2021,19,"Cass and Steph sharing a flat, a city and one increasingly exasperated Barbara.","cass steph barbara batfam humor",0],
+[8,"Batman/Superman: World's Finest","Waid & Mora",2022,20,"Bright, classic, self-contained superhero comics. The best modern place to start.","jl bruce dick damian humor",1],
+[8,"Justice League: Last Ride","Tom Taylor & Hairsine",2021,7,"The League reunites for a prisoner transport and it goes badly.","jl bruce",0],
+[8,"Death of the Justice League","Williamson & Sandoval",2022,1,"Pariah kills the League in one issue and clears the board.","jl event",0],
+[8,"Dark Crisis on Infinite Earths","Williamson & Various",2022,7,"With the League gone, the next generation has to hold the line.","event crossover jl dick damian",0],
+[8,"Shadow War","Williamson & Various",2022,9,"Deathstroke kills Ra's al Ghul and Damian goes to war over it.","damian ras deathstroke crossover batfam",0],
+[8,"Robin (Joshua Williamson)","Williamson & Melnikov",2021,17,"Damian enters an island death tournament for immortals. Enormous fun.","damian batfam ras humor",0],
+[8,"Batman vs. Robin","Waid & Mora",2022,5,"Damian possessed, magic loose in Gotham, and Bruce with no good options.","damian bruce ras crossover",0],
+[8,"Lazarus Planet","Various",2023,8,"Magic remakes the DCU's powers. Mostly a Bat-adjacent anthology.","event crossover damian",0],
+[8,"Tim Drake: Robin","Fitzmartin & Chang",2022,10,"Tim on the Gotham marina, running a murder case and working out who he is.","tim batfam mystery streetlevel",0],
+[8,"Batman: Failsafe","Zdarsky & Jiménez",2022,6,"Bruce's own unbeatable contingency machine activates, and its target is Batman.","bruce batfam mystery",1],
+[8,"Batman: The Bat-Man of Gotham","Zdarsky & Jiménez",2023,6,"Bruce stranded in a Dark Multiverse Gotham that already has a Batman.","bruce selina",0],
+[8,"Batman: Dark Prisons","Zdarsky & Di Giandomenico",2023,6,"Zur-En-Arrh takes the wheel and Bruce is a passenger in his own head.","bruce psych joker",0],
+[8,"Detective Comics: Gotham Nocturne","Ram V & Camuncoli",2023,20,"An opera-structured, occult Gotham. Dense, atmospheric and brilliant.","bruce horror art mystery batfam",1],
+[8,"Batman: Gotham War","Zdarsky, Williamson & Various",2023,10,"Selina trains Gotham's criminals to steal safely. Bruce objects with his fists.","selina batfam crossover jason",0],
+[8,"Knight Terrors","Williamson & Various",2023,10,"A line-wide nightmare event. Bat-heavy by design.","event crossover horror",0],
+[8,"Absolute Power","Williamson & Various",2024,10,"Amanda Waller strips the heroes of their powers and Batman has to be the plan.","event crossover jl bruce",0],
+[8,"Batman and Robin (2023)","Williamson & Di Meo",2023,12,"Bruce and Damian sharing a flat, going to school, and rebuilding something.","damian bruce batfam humor",0],
+
+[9,"The Dark Knight Returns","Frank Miller",1986,4,"A fifty-five-year-old Bruce comes back to a Gotham that stopped needing him. The other pillar.","elseworld bruce joker twoface epic",1],
+[9,"Kingdom Come","Waid & Ross",1996,4,"The next generation goes feral and Batman quietly builds the only workable third option.","elseworld jl art epic",1],
+[9,"Batman: Creature of the Night","Busiek & Leon",2017,4,"A boy in our world loses his parents, and something answers. Quietly one of the best ever written.","elseworld horror psych origin",0],
+[9,"Batman: Year 100","Paul Pope",2006,4,"2039. A Batman who cannot possibly still be alive, and a state that wants to know why.","elseworld art mystery noir",0],
+[9,"JLA: The Nail","Alan Davis",1998,3,"The Kents' tyre goes flat, Superman is never found, and the world curdles.","elseworld jl bruce",0],
+[9,"Batman: Last Knight on Earth","King & Capullo",2019,3,"Bruce wakes in a dead world carrying the Joker's head in a jar for company.","elseworld joker bruce epic",0],
+[9,"Absolute Batman","Snyder & Dragotta",2024,12,"A Bruce with no money, no butler and an axe. Zero prerequisites — start here if you like.","elseworld bruce origin",1],
+[9,"Gotham by Gaslight","Augustyn & Mignola",1989,1,"Victorian Batman hunts Jack the Ripper. The original Elseworld.","elseworld noir mystery art",0],
+[9,"Batman & Dracula: Red Rain","Moench & Kelley Jones",1991,3,"Batman becomes a vampire to beat one. Two sequels follow, both unhinged.","elseworld horror",0],
+[9,"Batman: The Imposter","Kennedy & Guéra",2021,3,"A grounded Gotham where somebody else is killing people in the suit.","elseworld crime noir psych",0],
+[9,"Batman: White Knight","Sean Murphy",2017,8,"A cured Jack Napier runs for office against an increasingly unstable Batman.","elseworld joker harley",0],
+[9,"Batman: Curse of the White Knight","Sean Murphy",2019,8,"Azrael, and the Wayne family's real history. Harder-edged than the first.","elseworld joker azrael",0],
+[9,"Batman: Noel","Lee Bermejo",2011,1,"A Christmas Carol, painted, with Batman as Scrooge.","elseworld art joker",0],
+[9,"The Doom That Came to Gotham","Mignola & Casey",2000,3,"Lovecraft's Gotham, drawn by the Hellboy team. Exactly as good as that sounds.","elseworld horror art",0],
+[9,"Batman: Earth One","Johns & Gary Frank",2012,3,"A clumsier, angrier beginner Batman who is bad at this for a while.","elseworld origin bruce",0],
+[9,"Nightwing: The New Order","Higgins & Sook",2017,6,"Dick outlawed superpowers and now hunts the people who have them, including his own son.","elseworld dick",0],
+[9,"Batman Adventures / The Adventures Continue","Dini, Puckett, Templeton & Burnett",1992,60,"The animated series in print. Ageless, and where Harley came from.","elseworld harley joker humor",0],
+[9,"DCeased","Tom Taylor & Hairsine",2019,6,"A zombie apocalypse spread by the Anti-Life Equation. Grim, propulsive fun.","elseworld jl horror",0],
+[9,"Injustice: Gods Among Us","Tom Taylor & Various",2013,60,"Superman turns tyrant and Batman leads the resistance. Long, but very readable.","elseworld jl bruce",0],
+[9,"Batman: Gotham Noir","Brubaker & Phillips",2001,1,"A 1940s hardboiled riff with Gordon as the drunk detective.","elseworld noir gordon crime",0],
+[9,"Batman: Arkham City / Arkham Unhinged","Various",2011,40,"Game tie-ins. Fine, optional, occasionally very good.","elseworld joker",0],
+
+[10,"Countdown to Final Crisis","Various",2007,51,"Fifty-one weeks that lead nowhere and actively contradict Final Crisis.","event skip",2],
+[10,"Damian: Son of the Batman","Andy Kubert",2013,4,"An alternate-future Damian. Handsome, hollow.","damian elseworld skip",2],
+[10,"Batman: Family","Grayson & Various",2002,8,"A minor mob arc already covered by the books around it.","batfam skip",2],
+[10,"Two-Face: Crime and Punishment","Moench & Various",1995,1,"Completist material only.","twoface skip",2],
+[10,"Scarecrow: Year One","Various",2005,2,"Completist material only.","scarecrow skip",2],
+[10,"Batman: Nine Lives","Motter & Lark",2002,1,"Noir pastiche. Pleasant, inessential.","elseworld noir skip",2],
+[10,"Batman: Holy Terror","Brennert & Cowan",1991,1,"The first Elseworld by name. A curiosity now.","elseworld skip",2],
+[10,"Superman: Speeding Bullets","Various",1993,1,"Kal-El raised as Bruce Wayne. One joke, told once.","elseworld skip",2],
+[10,"Batman: Dark Knight of the Round Table","Various",1998,2,"Arthurian Batman.","elseworld skip",2],
+[10,"Batman: Castle of the Bat","Various",1994,1,"Frankenstein Batman.","elseworld skip",2],
+[10,"Batman: Brotherhood of the Bat","Various",1995,1,"Ra's-run future Gotham.","elseworld ras skip",2],
+[10,"Batman: Dark Allegiances","Chaykin",1996,1,"1930s pulp riff.","elseworld skip",2],
+[10,"Batman: Death by Design","Kidd & Taylor",2012,1,"An architecture book with Batman in it. Beautiful, empty.","elseworld art skip",2],
+[10,"Batman: Europa","Azzarello, Casali & Camuncoli",2015,4,"Batman and Joker on a road trip. Fumbled.","joker skip",2],
+[10,"The Dark Knight Strikes Again","Frank Miller",2001,3,"The Dark Knight Returns sequel. Widely regretted.","elseworld skip",2],
+[10,"Millennium","Englehart & Staton",1988,8,"Line-wide event. Skip.","event skip",2],
+[10,"Invasion!","Giffen & McDonnell",1988,3,"Line-wide event. Skip.","event skip",2],
+[10,"Armageddon 2001","Various",1991,2,"Line-wide event with a leaked ending. Skip.","event skip",2],
+[10,"Genesis","Byrne & Jurgens",1997,4,"Line-wide event. Skip.","event skip",2],
+[10,"Day of Judgment","Johns & Porter",1999,5,"Line-wide event. Skip.","event skip",2],
+[10,"Convergence","Various",2015,9,"A holding pattern during DC's office move. Skip.","event skip",2]
+];
+
+
+const BOOKS = RAW.map((r,i)=>({
+  id:'b'+i, phase:r[0], title:r[1], by:r[2], year:r[3], issues:r[4],
+  syn:r[5], tags:r[6].split(' '), flag:r[7], custom:false
+}));
+
+/* ══ STATE ═════════════════════════════════════════════ */
+const SEED=['Batman: Year One','Batman: Zero Year','Batman: Venom','Batman: The Long Halloween'];
+const KEY='longread:state:v2', COVER_KEY='longread:covers:v1', AI_KEY='longread:ai:v1';
+
+let state={read:[],custom:[],seeded:false,covers:{},real:true,theme:'comic',view:'vertical'};
+let all=BOOKS.slice(), filter='all', coreOnly=false, query='', memoryOnly=false;
+let coverCache={}, aiCache={}, realOn=true, coverFails=0, coverPaused=0, coverKind=null, cq=[], cqActive=0, cvT, aiT;
+
+const $=s=>document.querySelector(s);
+const $$=s=>Array.from(document.querySelectorAll(s));
+const isRead=id=>state.read.includes(id);
+
+async function load(){
+  Store.init();
+  try{ const r=await Store.get(KEY); if(r) Object.assign(state,JSON.parse(r)); }catch(e){}
+  state.read=state.read||[]; state.custom=state.custom||[]; state.covers=state.covers||{};
+  realOn = state.real!==false;
+  try{ const c=await Store.get(COVER_KEY); if(c) coverCache=JSON.parse(c); }catch(e){}
+  try{ const a=await Store.get(AI_KEY); if(a) aiCache=JSON.parse(a); }catch(e){}
+  if(!state.seeded){
+    state.read=BOOKS.filter(b=>SEED.includes(b.title)).map(b=>b.id);
+    state.seeded=true; save();
+  }
+  applyTheme(state.theme||'comic'); applyView(state.view||'vertical');
+  $('#realToggle').setAttribute('aria-pressed',realOn);
+  rebuild(); render();
+}
+async function save(){
+  const ok=await Store.set(KEY,JSON.stringify(state));
+  if(!ok&&!memoryOnly){ memoryOnly=true; toast('Not saved — export a code to keep it'); }
+}
+function persistCovers(){ clearTimeout(cvT); cvT=setTimeout(()=>Store.set(COVER_KEY,JSON.stringify(coverCache)),1500); }
+function persistAI(){ clearTimeout(aiT); aiT=setTimeout(()=>Store.set(AI_KEY,JSON.stringify(aiCache)),1500); }
+function rebuild(){ all=BOOKS.concat(state.custom.map(c=>({...c,custom:true}))); IDF=null; }
+
+/* ══ HELPERS ═══════════════════════════════════════════ */
+const mins=n=>Math.max(5,Math.round(n*5.5));
+function dur(n){ const m=mins(n); if(m<60) return m+'m'; const h=Math.floor(m/60),r=m%60; return r?h+'h '+r+'m':h+'h'; }
+function hash(s){ let h=0; for(let i=0;i<s.length;i++) h=(h*31+s.charCodeAt(i))|0; return Math.abs(h); }
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+const themeVal=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* ══ COVER PLATES ══════════════════════════════════════ */
+function motifFor(tags){
+  const t=tags.join(' ');
+  if(/\bjoker\b|harley/.test(t)) return 'card';
+  if(/owls/.test(t)) return 'owl';
+  if(/damian|dick|tim|jason|steph|duke|batfam/.test(t)) return 'shield';
+  if(/\bjl\b|cosmic|darkseid|event/.test(t)) return 'star';
+  if(/horror|skip/.test(t)) return 'skull';
+  if(/selina/.test(t)) return 'claw';
+  return 'bat';
+}
+const MOTIF={
+  bat:'<path d="M50 24c6 8 12 12 20 10 8-2 16-6 22-10-4 8-6 16-4 24-8-4-16-2-22 4-6 6-11 14-16 24-5-10-10-18-16-24-6-6-14-8-22-4 2-8 0-16-4-24 6 4 14 8 22 10 8 2 14-2 20-10z"/>',
+  card:'<path d="M50 10 78 50 50 90 22 50z"/>',
+  shield:'<path d="M50 12 86 23c0 37-16 60-36 68C30 83 14 60 14 23z"/>',
+  owl:'<path d="M18 32Q50 8 82 32q6 30-32 56Q12 62 18 32z"/><circle cx="36" cy="42" r="9" fill="#000" opacity=".5"/><circle cx="64" cy="42" r="9" fill="#000" opacity=".5"/>',
+  star:'<path d="M50 8 62 38 94 38 68 57 78 89 50 70 22 89 32 57 6 38 38 38z"/>',
+  skull:'<path d="M50 12c22 0 32 15 32 32 0 12-6 18-6 26 0 6-10 10-26 10s-26-4-26-10c0-8-6-14-6-26 0-17 10-32 32-32z"/><circle cx="37" cy="46" r="9" fill="#000" opacity=".55"/><circle cx="63" cy="46" r="9" fill="#000" opacity=".55"/>',
+  claw:'<path d="M22 12 34 12 46 88 34 88z"/><path d="M44 8 56 8 68 84 56 84z"/><path d="M66 14 78 14 90 90 78 90z"/>'
+};
+function wrapTitle(t,per){
+  const words=t.replace(/[—–]/g,'-').split(' '); const lines=[]; let cur='';
+  for(const w of words){ if((cur+' '+w).trim().length>per&&cur){ lines.push(cur); cur=w; } else cur=(cur?cur+' ':'')+w; }
+  if(cur) lines.push(cur); return lines.slice(0,4);
+}
+function cover(b,big){
+  const [,,bg,ac]=PHASES[b.phase];
+  const h=hash(b.title), rot=(h%7)-3, uid='g'+h;
+  const modern=state.theme==='modern', caseF=state.theme==='case';
+  const motif=MOTIF[motifFor(b.tags)];
+  const lines=wrapTitle(modern?b.title:b.title.toUpperCase(), big?15:13);
+  const fs=big?(lines.length>3?20:lines.length>2?24:27):(lines.length>3?18:lines.length>2?21:24);
+  const boxH=lines.length*(fs*1.08)+16;
+  const ff=modern?"Inter, system-ui, sans-serif":"Anton, Impact, sans-serif";
+  const fw=modern?'700':'400';
+  let ty=440-boxH+fs, text='';
+  lines.forEach(l=>{ text+=`<text x="20" y="${ty}" font-family="${ff}" font-weight="${fw}" font-size="${fs}" fill="#F0EBDC" letter-spacing="${modern?-0.4:0.2}">${esc(l)}</text>`; ty+=fs*1.08; });
+  const dots=modern?0.10:(caseF?0.30:0.26);
+  return `<svg viewBox="0 0 300 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cover for ${esc(b.title)}">
+<defs>
+<linearGradient id="${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${ac}" stop-opacity="${modern?.34:.55}"/><stop offset="1" stop-color="${bg}"/></linearGradient>
+<pattern id="d${uid}" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#000" opacity="${dots}"/></pattern>
+</defs>
+<rect width="300" height="450" fill="${bg}"/><rect width="300" height="450" fill="url(#${uid})"/>
+<rect width="300" height="450" fill="url(#d${uid})"/>
+<g transform="translate(150 188) rotate(${modern?0:rot}) scale(${modern?1.85:2.05}) translate(-50 -50)" fill="${ac}" opacity="${modern?.6:.92}">${motif}</g>
+<rect x="0" y="${450-boxH-14}" width="300" height="${boxH+14}" fill="#07080A" opacity="${modern?.86:.93}"/>
+<rect x="0" y="${450-boxH-15}" width="300" height="${modern?1.5:4}" fill="${caseF?'#C8102E':ac}"/>
+${text}
+<text x="20" y="437" font-family="${modern?'Inter, sans-serif':"'Space Mono', monospace"}" font-size="10.5" fill="#8A8478">${esc(modern?b.by:b.by.toUpperCase()).slice(0,34)}</text>
+<rect x="236" y="12" width="52" height="52" rx="${modern?10:0}" fill="#07080A" opacity=".8" stroke="${ac}" stroke-width="${modern?1:2}"/>
+<text x="262" y="36" text-anchor="middle" font-family="${ff}" font-weight="${fw}" font-size="18" fill="${ac}">${b.year}</text>
+<text x="262" y="53" text-anchor="middle" font-family="${modern?'Inter, sans-serif':"'Space Mono', monospace"}" font-size="9.5" fill="#8A8478">${b.issues>1?b.issues+(modern?' iss':' ISS'):(modern?'one':'ONE')}</text>
+${modern?'':'<rect x="2" y="2" width="296" height="446" fill="none" stroke="'+(caseF?'#E9E4D6':'#000')+'" stroke-width="'+(caseF?4:3)+'"/>'}
+</svg>`;
+}
+
+/* ══ REAL COVERS ═══════════════════════════════════════ */
+const STOP=['batman','comics','comic','the','and','vol','volume','book','dark','knight','deluxe','edition','omnibus'];
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const toks=s=>norm(s).split(' ').filter(w=>w.length>3&&!STOP.includes(w));
+
+async function olFetch(url,ms){
+  const ctrl=new AbortController(), to=setTimeout(()=>ctrl.abort(),ms);
+  const t0=performance.now();
+  try{
+    const res=await fetch(url,{signal:ctrl.signal,mode:'cors'});
+    if(!res.ok){ const e=new Error('http '+res.status); e.kind='http'; throw e; }
+    return await res.json();
+  }catch(err){
+    const dt=performance.now()-t0;
+    if(err.name==='AbortError'){ err.kind='slow'; }
+    // a fetch that dies almost instantly is the browser refusing, not the server
+    else if(!err.kind) err.kind = dt<400 ? 'blocked' : 'network';
+    throw err;
+  }finally{ clearTimeout(to); }
+}
+
+async function lookupCover(b){
+  const clean=b.title.replace(/\s*\(.*?\)\s*/g,' ').replace(/\s*—.*$/,'').replace(/\s*→.*$/,'')
+    .replace(/Vol\.?\s*[\d–\-]+/ig,'').replace(/[#:]/g,' ').replace(/\s+/g,' ').trim();
+  const q=/batman|robin|gotham|nightwing|batgirl|joker/i.test(clean)?clean:clean+' batman';
+  // title= is markedly faster than the full-text q= path; try it first
+  const tries=[
+    'https://openlibrary.org/search.json?title='+encodeURIComponent(clean)+'&fields=title,cover_i&limit=6',
+    'https://openlibrary.org/search.json?q='+encodeURIComponent(q)+'&fields=title,cover_i&limit=8'
+  ];
+  let lastErr=null;
+  for(const url of tries){
+    let data;
+    try{ data=await olFetch(url,18000); }
+    catch(e){ lastErr=e; if(e.kind==='blocked') throw e; continue; }
+    const want=toks(clean);
+    for(const d of (data.docs||[])){
+      if(!d.cover_i) continue;
+      const hits=want.filter(w=>toks(d.title||'').includes(w)).length;
+      if(!want.length||hits>=Math.min(2,want.length)) return 'https://covers.openlibrary.org/b/id/'+d.cover_i+'-L.jpg';
+    }
+  }
+  if(lastErr) throw lastErr;
+  return null; // reached the service fine, just no match
+}
+
+function enqueueCover(id){
+  if(!realOn||Date.now()<coverPaused) return;
+  if(coverCache[id]||state.covers[id]||cq.includes(id)) return;
+  cq.push(id); pumpCovers();
+}
+function pumpCovers(){
+  while(cqActive<2&&cq.length){ const id=cq.shift(); cqActive++; workCover(id).finally(()=>{cqActive--;pumpCovers();}); }
+}
+async function workCover(id){
+  const b=all.find(x=>x.id===id); if(!b) return;
+  markPending(id,true);
+  let src=null;
+  try{
+    src=await lookupCover(b);
+    coverFails=0; coverKind=null;
+  }catch(e){
+    coverFails++; coverKind=e.kind||'network';
+    markPending(id,false);
+    if(coverKind==='blocked'||coverFails>=5) pauseCovers(coverKind);
+    return;
+  }
+  coverCache[id]={url:(src&&await verifyImage(src))?src:null};
+  markPending(id,false);
+  if(coverCache[id].url) applyCover(id,coverCache[id].url);
+  persistCovers();
+  showCoverStatus();
+}
+function pauseCovers(kind){
+  cq.length=0; $$('.cw.pending').forEach(w=>w.classList.remove('pending'));
+  if(kind==='blocked'){
+    coverPaused=Infinity;
+    toast('Browser blocked the cover service');
+  }else{
+    coverPaused=Date.now()+40000;
+    toast('Cover service slow — retrying in 40s');
+    setTimeout(()=>{ coverPaused=0; coverFails=0; observeCovers(); },40000);
+  }
+  showCoverStatus();
+}
+function showCoverStatus(){
+  const el=$('#covstatus'); if(!el) return;
+  const done=Object.keys(coverCache).length, hit=Object.values(coverCache).filter(c=>c.url).length;
+  if(coverPaused===Infinity){
+    el.innerHTML='Cover lookup blocked by the browser'+
+      (location.protocol==='file:'?' — opening this file directly stops it reaching Open Library. Serve it over http, or run it in Claude.':'')+
+      ' <button id="covretry">Try again</button>';
+  }else if(Date.now()<coverPaused){
+    el.textContent='Cover service not responding — retrying shortly';
+  }else if(done){
+    el.textContent=`Covers: ${hit} found, ${done-hit} using plates`;
+  }else{
+    el.textContent='';
+  }
+  const r=$('#covretry');
+  if(r) r.onclick=()=>{ coverPaused=0; coverFails=0; io=null; render(); toast('Retrying cover lookup'); };
+}
+function verifyImage(src){
+  return new Promise(res=>{
+    const im=new Image(); let done=false;
+    const t=setTimeout(()=>{ if(!done){done=true;res(false);} },9000);
+    im.onload=()=>{done=true;clearTimeout(t);res(im.naturalWidth>10&&im.naturalHeight>10);};
+    im.onerror=()=>{done=true;clearTimeout(t);res(false);};
+    im.src=src;
+  });
+}
+const markPending=(id,on)=>$$('[data-cw="'+id+'"]').forEach(w=>w.classList.toggle('pending',on));
+function applyCover(id,src){
+  if(!realOn||state.covers[id]==='none') return;
+  $$('[data-cw="'+id+'"]').forEach(w=>{
+    if(w.querySelector('img')) return;
+    const im=document.createElement('img');
+    im.alt=''; im.decoding='async';
+    im.onerror=()=>{ im.remove(); w.classList.remove('has'); };
+    im.src=src; w.appendChild(im); w.classList.add('has');
+  });
+}
+function plate(b,big){
+  const ov=state.covers[b.id]; let src=null;
+  if(ov&&ov!=='none') src=ov;
+  else if(realOn&&ov!=='none'&&coverCache[b.id]&&coverCache[b.id].url) src=coverCache[b.id].url;
+  return '<div class="cw'+(src?' has':'')+'" data-cw="'+b.id+'">'+cover(b,big)+
+    (src?'<img alt="" decoding="async" src="'+esc(src)+'" onerror="this.remove()">':'')+'</div>';
+}
+let io;
+function observeCovers(){
+  if(!realOn||Date.now()<coverPaused) return;
+  if(!io) io=new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ enqueueCover(e.target.dataset.cw); io.unobserve(e.target); } });
+  },{rootMargin:'420px'});
+  $$('.cw:not(.has)').forEach(w=>{ const id=w.dataset.cw; if(!coverCache[id]&&!state.covers[id]) io.observe(w); });
+}
+function coverLabel(b){
+  const ov=state.covers[b.id];
+  if(ov&&ov!=='none') return 'Cover you supplied';
+  if(ov==='none') return 'Generated plate (pinned)';
+  if(!realOn) return 'Generated plate';
+  if(coverCache[b.id]&&coverCache[b.id].url) return 'Cover via Open Library';
+  if(coverCache[b.id]) return 'No cover match — generated plate';
+  if(coverPaused) return 'Cover service unavailable';
+  return 'Looking for a cover…';
+}
+
+/* ══ SIMILARITY ════════════════════════════════════════ */
+/* Offline scorer. Runs with no network at all, so it has to be decent:
+   rare shared tags count for more than common ones, creators are a strong
+   signal, and synopsis wording breaks ties. */
+let IDF=null, SYN=null;
+const SYN_STOP=new Set(('the a an and or of in on to for with his her its their this that then than as at by from into over under after before while '+
+ 'batman bruce wayne gotham city comic book issue story arc run one first new own who what when very just about goes gets take takes come comes back '+
+ 'batmans dark knight not but all any some more most much many own out up down off own is are was were be been being has have had').split(' '));
+
+function buildIndex(){
+  IDF={}; SYN={};
+  const n=all.length, df={};
+  all.forEach(b=>{ new Set(b.tags).forEach(t=>df[t]=(df[t]||0)+1); });
+  Object.keys(df).forEach(t=>IDF[t]=Math.log(n/(1+df[t]))+0.35);
+  all.forEach(b=>{
+    SYN[b.id]=new Set(norm(b.syn).split(' ').filter(w=>w.length>3&&!SYN_STOP.has(w)));
+  });
+}
+function surnames(by){
+  if(!by||/^(various|unknown)$/i.test(by)) return [];
+  return by.split(/[,&]|\band\b/).map(s=>s.trim().split(/\s+/).pop().toLowerCase())
+           .filter(s=>s.length>3);
+}
+function scorePair(b,o){
+  let s=0;
+  // 1. tag overlap, weighted by rarity — "owls" is worth more than "bruce"
+  b.tags.forEach(t=>{ if(o.tags.includes(t)) s+=(IDF[t]||1)*1.9; });
+  // 2. shared creators — the strongest single signal
+  const A=surnames(b.by), B=surnames(o.by);
+  const shared=A.filter(x=>B.includes(x)).length;
+  if(shared) s+=5.5*shared;
+  // 3. era proximity
+  if(o.phase===b.phase) s+=1.6;
+  else if(Math.abs(o.phase-b.phase)===1) s+=0.5;
+  const dy=Math.abs(o.year-b.year);
+  if(dy<=3) s+=0.9; else if(dy<=8) s+=0.4;
+  // 4. synopsis wording
+  let ov=0; SYN[b.id].forEach(w=>{ if(SYN[o.id].has(w)) ov++; });
+  s+=Math.min(ov,4)*0.8;
+  // 5. nudge toward quality, away from the skip tier
+  if(o.flag===1) s+=0.8;
+  if(o.flag===2) s-=6;
+  if(b.tags.includes('elseworld')!==o.tags.includes('elseworld')) s-=2.2;
+  return s;
+}
+function localSimilar(b,n){
+  if(!IDF) buildIndex();
+  return all.filter(o=>o.id!==b.id)
+    .map(o=>({o,s:scorePair(b,o)}))
+    .filter(x=>x.s>2.5)
+    .sort((a,c)=>c.s-a.s)
+    .slice(0,n||4);
+}
+function whyLocal(b,o){
+  const shared=surnames(b.by).filter(x=>surnames(o.by).includes(x));
+  if(shared.length) return 'Same creator';
+  const tags=b.tags.filter(t=>o.tags.includes(t)).sort((x,y)=>(IDF[y]||1)-(IDF[x]||1));
+  if(tags.length) return 'Shares ' + tags.slice(0,2).join(', ');
+  if(o.phase===b.phase) return 'Same era';
+  return dur(o.issues);
+}
+
+/* Ask Claude to rank the WHOLE catalogue, and name books outside it */
+async function aiSimilar(b){
+  if(aiCache[b.id]) return aiCache[b.id];
+  const list=all.filter(o=>o.id!==b.id&&o.flag!==2)
+    .map(o=>`${o.id}|${o.title}|${o.by}|${o.year}`).join('\n');
+  const prompt=
+`You are a comics librarian. A reader just finished this Batman book:
+
+TITLE: ${b.title}
+CREATORS: ${b.by} (${b.year})
+ABOUT: ${b.syn}
+
+Here is their ENTIRE catalogue, one per line as id|title|creators|year:
+${list}
+
+Pick the 4 entries from that catalogue a reader of the book above would most want next. Judge on tone, artistic sensibility, cast, thematic overlap and creator lineage — not just era. Then name 3 comics NOT in the catalogue (any publisher, any character) that share what makes this book good.
+
+Respond with ONLY raw JSON, no markdown fence, no preamble:
+{"matches":[{"id":"b12","why":"under 12 words"}],"beyond":[{"title":"...","by":"...","year":2015,"why":"under 14 words"}]}`;
+
+  const res=await fetch('https://api.anthropic.com/v1/messages',{
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({model:'claude-sonnet-4-6',max_tokens:1000,messages:[{role:'user',content:prompt}]})
+  });
+  if(!res.ok) throw new Error('api '+res.status);
+  const data=await res.json();
+  const txt=data.content.filter(c=>c.type==='text').map(c=>c.text).join('').replace(/```json|```/g,'').trim();
+  const parsed=JSON.parse(txt);
+  const out={
+    matches:(parsed.matches||[]).filter(m=>all.some(o=>o.id===m.id)).slice(0,4),
+    beyond:(parsed.beyond||[]).slice(0,3)
+  };
+  if(!out.matches.length) throw new Error('no matches');
+  aiCache[b.id]=out; persistAI();
+  return out;
+}
+
+/* ══ RENDER ════════════════════════════════════════════ */
+function visible(b){
+  if(coreOnly&&b.flag!==1) return false;
+  if(filter==='read'&&!isRead(b.id)) return false;
+  if(filter==='unread'&&isRead(b.id)) return false;
+  if(query){
+    const hay=(b.title+' '+b.by+' '+b.syn+' '+b.tags.join(' ')+' '+b.year).toLowerCase();
+    if(!hay.includes(query)) return false;
+  }
+  return true;
+}
+function flags(b){
+  return (b.flag===1?'<span class="flag core">Core</span>':'')+
+         (b.flag===2?'<span class="flag skip">Skip</span>':'')+
+         (b.custom?'<span class="flag mine">Added</span>':'');
+}
+const TICK='<svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="4" stroke-linecap="round"><path d="M4 13l6 6L20 5"/></svg>';
+
+function render(){
+  const shown=all.filter(visible);
+  renderVertical(shown); renderHorizontal(shown);
+  updateStats(shown.length); observeCovers(); showCoverStatus();
+}
+
+function renderVertical(shown){
+  let html='';
+  PHASES.forEach((p,pi)=>{
+    const inPhase=shown.filter(b=>b.phase===pi); if(!inPhase.length) return;
+    const total=all.filter(b=>b.phase===pi), done=total.filter(b=>isRead(b.id)).length;
+    const pct=total.length?Math.round(done/total.length*100):0;
+    html+=`<section class="phase" id="ph${pi}"><div class="ph-head">
+      <div class="ph-num">${pi===0?'Prologue':'Phase '+String(pi).padStart(2,'0')}</div>
+      <h2 class="ph-title">${esc(p[0])}</h2>
+      <div class="ph-sub">${esc(p[1])} · ${done}/${total.length} read</div>
+      <div class="ph-bar"><i style="width:${pct}%"></i></div></div>`;
+    inPhase.forEach(b=>{
+      html+=`<article class="entry${isRead(b.id)?' read':''}${b.flag===1?' essential':''}" data-id="${b.id}" tabindex="0" role="button" aria-label="${esc(b.title)}">
+        <div class="thumb">${plate(b,false)}</div>
+        <div class="e-body">
+          <h3 class="e-title">${esc(b.title)}</h3>
+          <div class="e-meta"><b>${esc(b.by)}</b><span>·</span><span>${b.year}</span><span>·</span>
+            <span>${b.issues>1?b.issues+' issues':'one-shot'}</span><span>·</span><span>${dur(b.issues)}</span>${flags(b)}</div>
+          <p class="e-syn">${esc(b.syn)}</p>
+        </div>
+        <button class="tick" data-tick="${b.id}" aria-pressed="${isRead(b.id)}" aria-label="${isRead(b.id)?'Mark unread':'Mark read'}">${TICK}</button>
+      </article>`;
+    });
+    html+='</section>';
+  });
+  $('#vscroll').innerHTML=html||'<div class="empty">Nothing matches. Clear the search or switch the filter.</div>';
+}
+
+function renderHorizontal(shown){
+  let nav='', track='';
+  PHASES.forEach((p,pi)=>{
+    const inPhase=shown.filter(b=>b.phase===pi); if(!inPhase.length) return;
+    const total=all.filter(b=>b.phase===pi), done=total.filter(b=>isRead(b.id)).length;
+    nav+=`<button data-jump="hp${pi}">${esc(p[0])} · ${done}/${total.length}</button>`;
+    track+=`<section class="hphase" id="hp${pi}">
+      <div class="hphase-head">
+        <div class="ph-num">${pi===0?'Prologue':'Phase '+String(pi).padStart(2,'0')}</div>
+        <h2 class="ph-title">${esc(p[0])}</h2>
+        <div class="ph-sub">${esc(p[1])}</div>
+      </div><div class="hcards">`;
+    inPhase.forEach(b=>{
+      track+=`<article class="hcard${isRead(b.id)?' read':''}${b.flag===1?' essential':''}" data-id="${b.id}" tabindex="0" role="button" aria-label="${esc(b.title)}">
+        ${plate(b,false)}
+        <div class="h-t">${esc(b.title)}</div>
+        <div class="h-m">${b.year} · ${dur(b.issues)}</div>
+        <div class="h-f">${flags(b)||'<span></span>'}
+          <button class="tick" data-tick="${b.id}" aria-pressed="${isRead(b.id)}" aria-label="${isRead(b.id)?'Mark unread':'Mark read'}">${TICK}</button>
+        </div></article>`;
+    });
+    track+='</div></section>';
+  });
+  $('#hnav').innerHTML=nav;
+  $('#track').innerHTML=track||'<div class="empty">Nothing matches.</div>';
+}
+
+function updateStats(shownCount){
+  const total=all.filter(b=>b.flag!==2).length;
+  const done=all.filter(b=>b.flag!==2&&isRead(b.id)).length;
+  const pct=total?Math.round(done/total*100):0, C=2*Math.PI*48;
+  $('#dialArc').setAttribute('stroke-dasharray',(C*pct/100)+' '+C);
+  $('#dialPct').textContent=pct+'%';
+  $('#dialBat').innerHTML=`<g transform="translate(56 56) scale(.42) translate(-50 -50)" opacity="${.2+pct/100*.8}">${MOTIF.bat}</g>`;
+  const left=all.filter(b=>b.flag!==2&&!isRead(b.id)).reduce((a,b)=>a+mins(b.issues),0);
+  $('#countline').textContent=`${shownCount} showing · ${done} of ${total} recommended read · about ${Math.round(left/60)} hours left`;
+  $('#footStat').textContent=`${all.length} entries · ${state.custom.length} added by you`;
+}
+
+/* ══ VIEW + THEME ══════════════════════════════════════ */
+function applyTheme(t){
+  state.theme=t; document.documentElement.dataset.theme=t;
+  $$('[data-theme-btn]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.themeBtn===t));
+}
+function applyView(v){
+  state.view=v; document.documentElement.dataset.view=v;
+  $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));
+}
+$$('[data-theme-btn]').forEach(b=>b.addEventListener('click',()=>{
+  applyTheme(b.dataset.themeBtn); save(); render(); if(sheetId) renderSheet(sheetId);
+}));
+$$('.seg [data-view]').forEach(b=>b.addEventListener('click',()=>{
+  applyView(b.dataset.view); save(); observeCovers();
+}));
+
+/* ══ EVENTS ════════════════════════════════════════════ */
+function bindCards(root){
+  root.addEventListener('click',e=>{
+    const t=e.target.closest('[data-tick]');
+    if(t){ e.stopPropagation(); return toggle(t.dataset.tick); }
+    const card=e.target.closest('[data-id]');
+    if(card) openSheet(card.dataset.id);
+  });
+  root.addEventListener('keydown',e=>{
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    const card=e.target.closest('[data-id]');
+    if(card&&e.target===card){ e.preventDefault(); openSheet(card.dataset.id); }
+  });
+}
+bindCards($('#vscroll')); bindCards($('#track'));
+
+function toggle(id){
+  const i=state.read.indexOf(id);
+  if(i>-1) state.read.splice(i,1); else state.read.push(id);
+  save(); render(); if(sheetId===id) renderSheet(sheetId);
+}
+
+$('#q').addEventListener('input',e=>{ query=e.target.value.trim().toLowerCase(); render(); });
+$$('.seg [data-filter]').forEach(b=>b.addEventListener('click',()=>{
+  filter=b.dataset.filter;
+  $$('.seg [data-filter]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  render();
+}));
+$('#coreOnly').addEventListener('click',e=>{ coreOnly=!coreOnly; e.currentTarget.setAttribute('aria-pressed',coreOnly); render(); });
+$('#realToggle').addEventListener('click',e=>{
+  realOn=!realOn; state.real=realOn; e.currentTarget.setAttribute('aria-pressed',realOn);
+  if(realOn){ coverPaused=0; coverFails=0; }
+  save(); render(); if(sheetId) renderSheet(sheetId);
+});
+$('#refetch').addEventListener('click',()=>{
+  coverCache={}; coverPaused=0; coverFails=0; cq.length=0; io=null;
+  persistCovers(); render(); showCoverStatus(); toast('Looking covers up again');
+});
+$('#reset').addEventListener('click',()=>{
+  if(!confirm('Clear every tick? Comics you added stay.')) return;
+  state.read=[]; save(); render(); toast('Progress cleared');
+});
+
+/* horizontal scrolling niceties */
+const track=$('#track');
+$('#hnav').addEventListener('click',e=>{
+  const b=e.target.closest('[data-jump]'); if(!b) return;
+  const el=document.getElementById(b.dataset.jump); if(!el) return;
+  track.scrollTo({left:el.offsetLeft-16,behavior:'smooth'});
+  $$('#hnav button').forEach(x=>x.setAttribute('aria-current',x===b));
+});
+$('#arrowL').addEventListener('click',()=>track.scrollBy({left:-track.clientWidth*.8,behavior:'smooth'}));
+$('#arrowR').addEventListener('click',()=>track.scrollBy({left:track.clientWidth*.8,behavior:'smooth'}));
+track.addEventListener('wheel',e=>{
+  if(Math.abs(e.deltaY)<=Math.abs(e.deltaX)) return;
+  track.scrollLeft+=e.deltaY; e.preventDefault();
+},{passive:false});
+track.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'){ track.scrollBy({left:200,behavior:'smooth'}); e.preventDefault(); }
+  if(e.key==='ArrowLeft'){ track.scrollBy({left:-200,behavior:'smooth'}); e.preventDefault(); }
+});
+track.addEventListener('scroll',()=>{ observeCovers(); },{passive:true});
+
+/* ══ SHEET ═════════════════════════════════════════════ */
+const scrim=$('#scrim'), sheet=$('#sheet');
+let sheetId=null, lastFocus=null;
+
+function openSheet(id){
+  lastFocus=document.activeElement; sheetId=id;
+  renderSheet(id); scrim.classList.add('on');
+  document.body.style.overflow='hidden'; scrim.scrollTop=0;
+  enqueueCover(id); sheet.querySelector('.close').focus();
+  runAI(id);
+}
+function closeSheet(){
+  scrim.classList.remove('on'); sheetId=null;
+  document.body.style.overflow=''; if(lastFocus) lastFocus.focus();
+}
+function renderSheet(id){
+  const b=all.find(x=>x.id===id); if(!b) return;
+  const r=isRead(b.id), cached=aiCache[b.id];
+  sheet.innerHTML=`
+  <button class="close" aria-label="Close">×</button>
+  <div class="sheet-top">
+    <div class="sheet-cover">
+      ${plate(b,true)}
+      <div class="src-note">${esc(coverLabel(b))}</div>
+      <svg class="seal ${r?'on':''}" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="ring" cx="50" cy="50" r="45"/><circle class="ring" cx="50" cy="50" r="38" stroke-width="1.5"/>
+        <text x="50" y="42" font-size="12">APPROVED</text>
+        <text x="50" y="61" font-size="21">READ</text>
+        <text x="50" y="74" font-size="9">BY THE READER</text>
+      </svg>
+    </div>
+    <div class="sheet-info">
+      <h2>${esc(b.title)}</h2>
+      <div class="by">${esc(b.by)} · ${b.year}</div>
+      <div class="stats">
+        <div class="stat"><b>${b.issues>1?b.issues:'1'}</b><span>${b.issues>1?'Issues':'One-shot'}</span></div>
+        <div class="stat"><b>${dur(b.issues)}</b><span>Est. read</span></div>
+        <div class="stat"><b>${esc(PHASES[b.phase][0].split(' ')[0])}</b><span>Phase ${b.phase}</span></div>
+      </div>
+      <p class="sheet-syn">${esc(b.syn)}</p>
+      <div class="tags">${b.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
+    </div>
+  </div>
+  <div class="sheet-act">
+    <button class="act" data-tick="${b.id}">${r?'Mark as unread':'Mark as read'}</button>
+    <button class="act ghost" id="setcov">Different cover</button>
+    <button class="act ghost" id="recov">${state.covers[b.id]==='none'?'Fetch a cover':'Use the plate'}</button>
+    ${b.custom?'<button class="act ghost" id="del">Remove entry</button>':''}
+  </div>
+  <div class="similar" id="simzone">${simHTML(b,cached,!cached)}</div>`;
+}
+
+function simHTML(b,ai,loading){
+  const list = ai ? ai.matches.map(m=>({o:all.find(o=>o.id===m.id),why:m.why})).filter(x=>x.o)
+                  : localSimilar(b,4).map(x=>({o:x.o,why:whyLocal(b,x.o)}));
+  let h=`<div class="sim-h">${ai?'Ranked across all '+all.length+' entries':'Closest in your list'}
+    ${loading?'<span class="spin"></span><span style="color:var(--text-3)">looking wider…</span>':''}</div>
+  <div class="sim-grid">`;
+  list.forEach(({o,why})=>{
+    h+=`<button class="sim" data-go="${o.id}">${plate(o,false)}
+      <div class="sim-t">${esc(o.title)}</div>
+      <div class="sim-w">${esc(why||dur(o.issues))}</div></button>`;
+  });
+  h+='</div>';
+  if(ai&&ai.beyond&&ai.beyond.length){
+    h+=`<div class="beyond"><div class="sim-h">Outside this list</div>`;
+    ai.beyond.forEach((x,i)=>{
+      h+=`<div class="brow"><div><b>${esc(x.title)}</b><small>${esc(x.by||'')}${x.year?' · '+x.year:''} — ${esc(x.why||'')}</small></div>
+        <button data-add="${i}">Add</button></div>`;
+    });
+    h+='</div>';
+  }
+  return h;
+}
+
+async function runAI(id){
+  const b=all.find(x=>x.id===id); if(!b||aiCache[id]) return;
+  try{
+    const ai=await aiSimilar(b);
+    if(sheetId===id){ $('#simzone').innerHTML=simHTML(b,ai,false); observeCovers(); }
+  }catch(e){
+    if(sheetId===id) $('#simzone').innerHTML=simHTML(b,null,false);
+  }
+}
+
+sheet.addEventListener('click',e=>{
+  if(e.target.closest('.close')) return closeSheet();
+  const t=e.target.closest('[data-tick]'); if(t) return toggle(t.dataset.tick);
+  const go=e.target.closest('[data-go]');
+  if(go){ sheetId=go.dataset.go; renderSheet(sheetId); scrim.scrollTop=0; enqueueCover(sheetId); observeCovers(); runAI(sheetId); return; }
+  const add=e.target.closest('[data-add]');
+  if(add){
+    const b=all.find(x=>x.id===sheetId), sug=aiCache[sheetId].beyond[+add.dataset.add];
+    const c={id:'u'+Date.now(),phase:b.phase,title:sug.title,by:sug.by||'Unknown',
+      year:sug.year||b.year,issues:6,syn:sug.why||'Suggested alongside '+b.title,
+      tags:b.tags.slice(0,4),flag:0};
+    state.custom.push(c); save(); rebuild(); render(); toast('Added to the timeline'); return;
+  }
+  if(e.target.id==='setcov'){
+    const cur=(state.covers[sheetId]&&state.covers[sheetId]!=='none')?state.covers[sheetId]:'';
+    const u=prompt('Paste an image URL for this cover:',cur); if(u===null) return;
+    if(u.trim()) state.covers[sheetId]=u.trim(); else delete state.covers[sheetId];
+    save(); render(); renderSheet(sheetId); return;
+  }
+  if(e.target.id==='recov'){
+    if(state.covers[sheetId]==='none'){ delete state.covers[sheetId]; delete coverCache[sheetId]; persistCovers(); enqueueCover(sheetId); }
+    else state.covers[sheetId]='none';
+    save(); render(); renderSheet(sheetId); return;
+  }
+  if(e.target.id==='del'){
+    if(!confirm('Remove this entry?')) return;
+    state.custom=state.custom.filter(c=>c.id!==sheetId);
+    state.read=state.read.filter(x=>x!==sheetId);
+    save(); rebuild(); render(); closeSheet(); toast('Entry removed');
+  }
+});
+scrim.addEventListener('click',e=>{ if(e.target===scrim) closeSheet(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&scrim.classList.contains('on')) closeSheet(); });
+
+/* ══ ADD ═══════════════════════════════════════════════ */
+$('#openSync').addEventListener('click',openSync);
+$('#openAdd').addEventListener('click',()=>{
+  lastFocus=document.activeElement; sheetId=null;
+  sheet.innerHTML=`<button class="close" aria-label="Close">×</button>
+  <div class="form">
+    <h2>Add a comic</h2>
+    <p>Anything the list is missing. It slots into the phase you pick.</p>
+    <div class="fg"><label for="f-t">Title</label><input id="f-t" placeholder="Batman: …"></div>
+    <div class="fg"><label for="f-c">Creators</label><input id="f-c" placeholder="Writer &amp; artist"></div>
+    <div class="frow">
+      <div class="fg"><label for="f-y">Year</label><input id="f-y" type="number" value="2020" min="1939" max="2030"></div>
+      <div class="fg"><label for="f-i">Issues</label><input id="f-i" type="number" value="6" min="1" max="200"></div>
+    </div>
+    <div class="fg"><label for="f-p">Phase</label><select id="f-p">${PHASES.map((p,i)=>`<option value="${i}">${i===0?'Prologue':'Phase '+i} — ${esc(p[0])}</option>`).join('')}</select></div>
+    <div class="fg"><label for="f-s">Synopsis</label><textarea id="f-s" placeholder="One or two lines."></textarea></div>
+    <div class="fg"><label for="f-g">Tags (space separated)</label><input id="f-g" placeholder="bruce joker mystery"></div>
+    <div class="fg"><label for="f-cov">Cover URL (optional — blank looks one up)</label><input id="f-cov" placeholder="https://…"></div>
+    <div class="err" id="f-err"></div>
+    <button class="act" id="f-save">Add to the timeline</button>
+  </div>`;
+  scrim.classList.add('on'); document.body.style.overflow='hidden'; scrim.scrollTop=0;
+  $('#f-t').focus();
+  $('#f-save').addEventListener('click',()=>{
+    const t=$('#f-t').value.trim();
+    if(!t){ $('#f-err').textContent='Give it a title first.'; $('#f-t').focus(); return; }
+    const c={id:'u'+Date.now(),phase:+$('#f-p').value,title:t,
+      by:$('#f-c').value.trim()||'Unknown',year:+$('#f-y').value||2020,
+      issues:Math.max(1,+$('#f-i').value||1),syn:$('#f-s').value.trim()||'No synopsis yet.',
+      tags:($('#f-g').value.trim()||'bruce').toLowerCase().split(/\s+/),flag:0};
+    const cu=$('#f-cov').value.trim(); if(cu) state.covers[c.id]=cu;
+    state.custom.push(c); save(); rebuild(); render(); closeSheet(); toast('Added to the timeline');
+  });
+});
+
+/* ══ STORAGE ═══════════════════════════════════════════
+   Claude's window.storage when running as an artifact; the browser's
+   own store when opened as a downloaded file; memory as last resort. */
+const Store={
+  mode:'memory', mem:{},
+  init(){
+    if(window.storage && typeof window.storage.get==='function'){ this.mode='claude'; return; }
+    try{
+      const k='__lr_probe'; window.localStorage.setItem(k,'1'); window.localStorage.removeItem(k);
+      this.mode='local';
+    }catch(e){ this.mode='memory'; }
+  },
+  async get(k){
+    if(this.mode==='claude'){ try{ const r=await window.storage.get(k); return r&&r.value; }catch(e){ return null; } }
+    if(this.mode==='local'){ try{ return window.localStorage.getItem(k); }catch(e){ return null; } }
+    return this.mem[k]||null;
+  },
+  async set(k,v){
+    if(this.mode==='claude'){ try{ await window.storage.set(k,v); return true; }catch(e){ return false; } }
+    if(this.mode==='local'){ try{ window.localStorage.setItem(k,v); return true; }catch(e){ return false; } }
+    this.mem[k]=v; return false;
+  },
+  label(){
+    return this.mode==='claude' ? 'Saved to your Claude account — follows you across devices'
+         : this.mode==='local'  ? 'Saved on this device — survives closing the tab and restarting'
+         : 'Not saved — this browser is blocking storage, so use a backup file';
+  }
+};
+
+/* ══ TRANSFER CODE ═════════════════════════════════════
+   1 version byte + 1 prefs byte + a read-bitfield over the built-in
+   books + CRC16, in Crockford base32 (no I/L/O/U, case-insensitive). */
+const B32='0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+function b32enc(bytes){
+  let out='',buf=0,bits=0;
+  for(const b of bytes){ buf=(buf<<8)|b; bits+=8;
+    while(bits>=5){ out+=B32[(buf>>(bits-5))&31]; bits-=5; } }
+  if(bits) out+=B32[(buf<<(5-bits))&31];
+  return out;
+}
+function b32dec(str){
+  const s=str.toUpperCase().replace(/[-\s]/g,'').replace(/[IL]/g,'1').replace(/O/g,'0').replace(/U/g,'V');
+  const out=[]; let buf=0,bits=0;
+  for(const ch of s){
+    const v=B32.indexOf(ch); if(v<0) throw new Error('bad character: '+ch);
+    buf=(buf<<5)|v; bits+=5;
+    if(bits>=8){ out.push((buf>>(bits-8))&255); bits-=8; }
+  }
+  return out;
+}
+function crc16(bytes){
+  let c=0xFFFF;
+  for(const b of bytes){ c^=b<<8;
+    for(let i=0;i<8;i++) c = (c&0x8000) ? ((c<<1)^0x1021)&0xFFFF : (c<<1)&0xFFFF; }
+  return c;
+}
+function exportCode(){
+  const n=BOOKS.length, field=new Array(Math.ceil(n/8)).fill(0);
+  BOOKS.forEach((b,i)=>{ if(isRead(b.id)) field[i>>3]|=1<<(i&7); });
+  const themeIdx={comic:0,modern:1,case:2}[state.theme]||0;
+  const prefs = themeIdx | (state.view==='horizontal'?4:0) | (realOn?8:0);
+  const body=[1,prefs,...field];
+  const c=crc16(body);
+  const raw=[...body,(c>>8)&255,c&255];
+  const s=b32enc(raw);
+  return s.replace(/(.{5})(?=.)/g,'$1-');
+}
+function importCode(str){
+  const raw=b32dec(str);
+  if(raw.length<4) throw new Error('code is too short');
+  const body=raw.slice(0,-2), got=(raw[raw.length-2]<<8)|raw[raw.length-1];
+  if(crc16(body)!==got) throw new Error('code failed its checksum — check for a typo');
+  if(body[0]!==1) throw new Error('unrecognised code version');
+  const prefs=body[1], field=body.slice(2);
+  const readIds=[];
+  BOOKS.forEach((b,i)=>{ if(field[i>>3]!==undefined && (field[i>>3]>>(i&7))&1) readIds.push(b.id); });
+  const keptCustom=state.read.filter(id=>id.startsWith('u'));
+  state.read=readIds.concat(keptCustom);
+  state.theme=['comic','modern','case'][prefs&3]||'comic';
+  state.view=(prefs&4)?'horizontal':'vertical';
+  realOn=state.real=!!(prefs&8);
+  applyTheme(state.theme); applyView(state.view);
+  $('#realToggle').setAttribute('aria-pressed',realOn);
+  save(); render();
+  return readIds.length;
+}
+
+/* ══ QR (byte mode, ECC L, versions 1-5) ═══════════════ */
+const QEXP=new Uint8Array(512), QLOG=new Uint8Array(256);
+(function(){let x=1;for(let i=0;i<255;i++){QEXP[i]=x;QLOG[x]=i;x<<=1;if(x&0x100)x^=0x11d;}
+ for(let i=255;i<512;i++)QEXP[i]=QEXP[i-255];})();
+const qmul=(a,b)=>(a&&b)?QEXP[QLOG[a]+QLOG[b]]:0;
+function qPolyMul(a,b){const r=new Array(a.length+b.length-1).fill(0);
+  for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)r[i+j]^=qmul(a[i],b[j]);return r;}
+function qGen(n){let g=[1];for(let i=0;i<n;i++)g=qPolyMul(g,[1,QEXP[i]]);return g;}
+function qEcc(data,n){
+  const res=new Array(n).fill(0), g=qGen(n);
+  for(const d of data){ const f=d^res[0]; res.shift(); res.push(0);
+    if(f) for(let i=0;i<n;i++) res[i]^=qmul(g[i+1],f); }
+  return res;
+}
+const QCAP=[null,[19,7],[34,10],[55,15],[80,20],[108,26]];
+const QALIGN=[null,[],[6,18],[6,22],[6,26],[6,30]];
+const QMASKS=[(r,c)=>(r+c)%2===0,(r,c)=>r%2===0,(r,c)=>c%3===0,(r,c)=>(r+c)%3===0,
+ (r,c)=>(Math.floor(r/2)+Math.floor(c/3))%2===0,(r,c)=>((r*c)%2)+((r*c)%3)===0,
+ (r,c)=>((((r*c)%2)+((r*c)%3))%2)===0,(r,c)=>((((r+c)%2)+((r*c)%3))%2)===0];
+
+function qBuild(ver){
+  const size=17+4*ver;
+  const m=Array.from({length:size},()=>new Array(size).fill(0));
+  const fx=Array.from({length:size},()=>new Array(size).fill(false));
+  const set=(r,c,v)=>{m[r][c]=v;fx[r][c]=true;};
+  const finder=(R,C)=>{ for(let r=-1;r<=7;r++)for(let c=-1;c<=7;c++){
+    const rr=R+r,cc=C+c; if(rr<0||cc<0||rr>=size||cc>=size)continue;
+    const on=(r>=0&&r<=6&&(c===0||c===6))||(c>=0&&c<=6&&(r===0||r===6))||(r>=2&&r<=4&&c>=2&&c<=4);
+    set(rr,cc,on?1:0); } };
+  finder(0,0); finder(0,size-7); finder(size-7,0);
+  for(let i=8;i<size-8;i++){ set(6,i,i%2?0:1); set(i,6,i%2?0:1); }
+  for(const r of QALIGN[ver]) for(const c of QALIGN[ver]){
+    if((r<=8&&c<=8)||(r<=8&&c>=size-9)||(r>=size-9&&c<=8)) continue;
+    for(let dr=-2;dr<=2;dr++)for(let dc=-2;dc<=2;dc++)
+      set(r+dr,c+dc, Math.max(Math.abs(dr),Math.abs(dc))!==1 ?1:0);
+  }
+  set(size-8,8,1);
+  for(let i=0;i<=8;i++){ if(!fx[8][i])set(8,i,0); if(!fx[i][8])set(i,8,0); }
+  for(let i=0;i<8;i++){ if(!fx[8][size-1-i])set(8,size-1-i,0); if(!fx[size-1-i][8])set(size-1-i,8,0); }
+  return {m,fx,size};
+}
+function qFormat(mask){
+  const data=(1<<3)|mask; let v=data<<10;
+  for(let i=4;i>=0;i--) if(v&(1<<(i+10))) v^=0x537<<i;
+  return ((data<<10)|v)^0x5412;
+}
+function qApplyFormat(m,size,mask){
+  const f=qFormat(mask), bit=i=>(f>>i)&1;
+  const p1=[[8,0],[8,1],[8,2],[8,3],[8,4],[8,5],[8,7],[8,8],[7,8],[5,8],[4,8],[3,8],[2,8],[1,8],[0,8]];
+  p1.forEach(([r,c],i)=>{ m[r][c]=bit(14-i); });
+  for(let i=0;i<8;i++) m[8][size-1-i]=bit(i);
+  for(let i=0;i<7;i++) m[size-7+i][8]=bit(8+i);
+  m[size-8][8]=1;
+}
+function qPenalty(m,size){
+  let p=0;
+  for(let i=0;i<size;i++) for(const dir of [0,1]){
+    let run=1,prev=-1;
+    for(let j=0;j<size;j++){ const v=dir?m[j][i]:m[i][j];
+      if(v===prev)run++; else{ if(run>=5)p+=3+(run-5); run=1; prev=v; } }
+    if(run>=5)p+=3+(run-5);
+  }
+  for(let r=0;r<size-1;r++)for(let c=0;c<size-1;c++){
+    const v=m[r][c]; if(v===m[r][c+1]&&v===m[r+1][c]&&v===m[r+1][c+1])p+=3; }
+  const a=[1,0,1,1,1,0,1,0,0,0,0], b=[0,0,0,0,1,0,1,1,1,0,1];
+  for(let i=0;i<size;i++)for(let j=0;j<=size-11;j++){
+    let x1=true,x2=true,x3=true,x4=true;
+    for(let k=0;k<11;k++){
+      if(m[i][j+k]!==a[k])x1=false; if(m[i][j+k]!==b[k])x2=false;
+      if(m[j+k][i]!==a[k])x3=false; if(m[j+k][i]!==b[k])x4=false; }
+    if(x1)p+=40; if(x2)p+=40; if(x3)p+=40; if(x4)p+=40;
+  }
+  let dark=0; for(let r=0;r<size;r++)for(let c=0;c<size;c++)dark+=m[r][c];
+  p+=Math.floor(Math.abs(dark*100/(size*size)-50)/5)*10;
+  return p;
+}
+function qrMatrix(text){
+  const bytes=Array.from(new TextEncoder().encode(text));
+  let ver=0; for(let v=1;v<=5;v++) if(bytes.length<=QCAP[v][0]-2){ver=v;break;}
+  if(!ver) return null;
+  const cap=QCAP[ver][0]*8, bits=[];
+  const push=(val,n)=>{for(let i=n-1;i>=0;i--)bits.push((val>>i)&1);};
+  push(4,4); push(bytes.length,8); for(const b of bytes) push(b,8);
+  for(let i=0;i<4&&bits.length<cap;i++) bits.push(0);
+  while(bits.length%8) bits.push(0);
+  const pads=[0xEC,0x11]; let k=0;
+  while(bits.length<cap) push(pads[k++%2],8);
+  const cws=[]; for(let i=0;i<bits.length;i+=8){ let b=0; for(let j=0;j<8;j++)b=(b<<1)|bits[i+j]; cws.push(b); }
+  const full=cws.concat(qEcc(cws,QCAP[ver][1]));
+  let best=null;
+  for(let mask=0;mask<8;mask++){
+    const {m,fx,size}=qBuild(ver);
+    const db=[]; for(const b of full) for(let i=7;i>=0;i--) db.push((b>>i)&1);
+    let idx=0, up=true;
+    for(let col=size-1;col>0;col-=2){
+      if(col===6) col--;
+      for(let n2=0;n2<size;n2++){
+        const row=up?size-1-n2:n2;
+        for(let kk=0;kk<2;kk++){ const c=col-kk; if(fx[row][c])continue;
+          m[row][c]= idx<db.length?db[idx++]:0; }
+      }
+      up=!up;
+    }
+    for(let r=0;r<size;r++)for(let c=0;c<size;c++) if(!fx[r][c]&&QMASKS[mask](r,c)) m[r][c]^=1;
+    qApplyFormat(m,size,mask);
+    const p=qPenalty(m,size);
+    if(!best||p<best.p) best={p,m,size};
+  }
+  return best;
+}
+function qrSVG(text,px){
+  const q=qrMatrix(text); if(!q) return null;
+  const quiet=4, total=q.size+quiet*2;
+  let path='';
+  for(let r=0;r<q.size;r++)for(let c=0;c<q.size;c++)
+    if(q.m[r][c]) path+=`M${c+quiet} ${r+quiet}h1v1h-1z`;
+  return `<svg viewBox="0 0 ${total} ${total}" width="${px}" height="${px}" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transfer code as a QR code">
+    <rect width="${total}" height="${total}" fill="#fff"/><path d="${path}" fill="#000"/></svg>`;
+}
+
+/* ══ BACKUP FILE ═══════════════════════════════════════ */
+function backupBlob(){
+  return JSON.stringify({app:'the-long-read',v:1,saved:new Date().toISOString(),state},null,1);
+}
+function restoreBackup(text){
+  const o=JSON.parse(text);
+  if(o.app!=='the-long-read') throw new Error('not a Long Read backup file');
+  Object.assign(state,o.state||{});
+  state.read=state.read||[]; state.custom=state.custom||[]; state.covers=state.covers||{};
+  realOn=state.real!==false;
+  applyTheme(state.theme||'comic'); applyView(state.view||'vertical');
+  $('#realToggle').setAttribute('aria-pressed',realOn);
+  save(); rebuild(); render();
+  return state.read.length;
+}
+
+/* ══ SYNC SHEET ════════════════════════════════════════ */
+function openSync(){
+  lastFocus=document.activeElement; sheetId=null;
+  const code=exportCode();
+  const svg=qrSVG(code,220);
+  const done=all.filter(b=>b.flag!==2&&isRead(b.id)).length;
+  sheet.innerHTML=`<button class="close" aria-label="Close">×</button>
+  <div class="form">
+    <h2>Transfer your progress</h2>
+    <p>${esc(Store.label())}</p>
+
+    <div class="sync-split">
+      <div class="qrbox">${svg||'<div class="empty">Too much data for a QR — use the code or a backup file.</div>'}</div>
+      <div>
+        <label class="synclab">Transfer code — ${done} books marked read</label>
+        <div class="codebox" id="codebox">${esc(code)}</div>
+        <div class="syncbtns">
+          <button class="act" id="copycode">Copy code</button>
+          <button class="act ghost" id="dlbackup">Download backup</button>
+        </div>
+        <p class="hintline">Point another device's camera at the QR to read the code out, then paste it below. The code carries your ticks and display settings; a backup file also carries comics you've added.</p>
+      </div>
+    </div>
+
+    <div class="fg" style="margin-top:18px"><label for="impcode">Paste a transfer code</label>
+      <input id="impcode" placeholder="XXXXX-XXXXX-XXXXX…" autocapitalize="characters" spellcheck="false"></div>
+    <div class="err" id="imperr"></div>
+    <div class="syncbtns">
+      <button class="act" id="applycode">Apply code</button>
+      <button class="act ghost" id="upbackup">Restore from file</button>
+      <input type="file" id="fileinp" accept="application/json,.json" hidden>
+    </div>
+  </div>`;
+  scrim.classList.add('on'); document.body.style.overflow='hidden'; scrim.scrollTop=0;
+  sheet.querySelector('.close').focus();
+
+  $('#copycode').onclick=async()=>{
+    try{ await navigator.clipboard.writeText(code); toast('Code copied'); }
+    catch(e){
+      const r=document.createRange(); r.selectNodeContents($('#codebox'));
+      const sel=getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      toast('Selected — press copy');
+    }
+  };
+  $('#applycode').onclick=()=>{
+    const v=$('#impcode').value.trim();
+    if(!v){ $('#imperr').textContent='Paste a code first.'; return; }
+    try{ const n=importCode(v); closeSheet(); toast(n+' books restored'); }
+    catch(e){ $('#imperr').textContent=e.message; }
+  };
+  $('#dlbackup').onclick=()=>{
+    const blob=new Blob([backupBlob()],{type:'application/json'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='long-read-backup-'+new Date().toISOString().slice(0,10)+'.json';
+    a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+    toast('Backup downloaded');
+  };
+  $('#upbackup').onclick=()=>$('#fileinp').click();
+  $('#fileinp').onchange=e=>{
+    const f=e.target.files[0]; if(!f) return;
+    const fr=new FileReader();
+    fr.onload=()=>{ try{ const n=restoreBackup(fr.result); closeSheet(); toast(n+' books restored'); }
+                    catch(err){ $('#imperr').textContent=err.message; } };
+    fr.readAsText(f);
+  };
+}
+
+let tT;
+function toast(msg){
+  const el=$('#toast'); el.textContent=msg; el.classList.add('on');
+  clearTimeout(tT); tT=setTimeout(()=>el.classList.remove('on'),2300);
+}
+
+load();
+</script>
