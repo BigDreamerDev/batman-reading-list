@@ -40,6 +40,42 @@
   --fc:'Inter',system-ui,sans-serif; --fm:'Inter',system-ui,sans-serif;
   --tt:none; --tr-d:-.035em; --tr-l:.06em; --fw-d:800; --fw-t:600;
 }
+[data-theme="newsprint"]{
+  --bg:#EFE6D2; --bg-glow:rgba(230,36,41,.10);
+  --surface:#FFFDF7; --surface-2:#F6EEDC; --surface-3:#FFFDF7;
+  --line:#1A1A1E; --line-soft:rgba(26,26,30,.22); --news:#1A1A1E;
+  --text:#14141A; --text-2:#3E3E46; --text-3:#6E6E78;
+  --accent:#E62429; --accent-ink:#FFFDF7; --danger:#1D4ED8; --ok:#1B7F3B;
+  --r:0px; --r-sm:0px; --shadow:4px 4px 0 #14141A; --sheet-shadow:10px 10px 0 #1D4ED8;
+  --dots:.05; --plate-dots:.26; --plate-stroke:3;
+  --fd:'Anton',Impact,sans-serif; --fb:'Barlow',system-ui,sans-serif;
+  --fc:'Barlow Condensed',system-ui,sans-serif; --fm:'Space Mono',monospace;
+  --tt:uppercase; --tr-d:-.01em; --tr-l:.13em; --fw-d:400; --fw-t:700;
+}
+[data-theme="webhead"]{
+  --bg:#0B0A0E; --bg-glow:rgba(230,36,41,.10);
+  --surface:rgba(255,255,255,.04); --surface-2:rgba(255,255,255,.022); --surface-3:rgba(0,0,0,.4);
+  --line:rgba(255,255,255,.09); --line-soft:rgba(255,255,255,.05); --news:#F3F4F6;
+  --text:#F4F4F7; --text-2:#A6A6B2; --text-3:#6E6E7C;
+  --accent:#E8323C; --accent-ink:#FFFFFF; --danger:#3B82F6; --ok:#4ADE80;
+  --r:16px; --r-sm:10px; --shadow:0 6px 28px rgba(0,0,0,.55); --sheet-shadow:0 30px 90px rgba(0,0,0,.72);
+  --dots:0; --plate-dots:.10; --plate-stroke:0;
+  --fd:'Inter',system-ui,sans-serif; --fb:'Inter',system-ui,sans-serif;
+  --fc:'Inter',system-ui,sans-serif; --fm:'Inter',system-ui,sans-serif;
+  --tt:none; --tr-d:-.035em; --tr-l:.06em; --fw-d:800; --fw-t:600;
+}
+[data-theme="spiderverse"]{
+  --bg:#07040F; --bg-glow:rgba(255,45,149,.16);
+  --surface:#150C24; --surface-2:#0E0819; --surface-3:#050309;
+  --line:rgba(255,45,149,.32); --line-soft:rgba(0,229,255,.16); --news:#FF2D95;
+  --text:#F2EEFF; --text-2:#B9AEDC; --text-3:#7C71A0;
+  --accent:#FF2D95; --accent-ink:#07040F; --danger:#00E5FF; --ok:#7CFFB2;
+  --r:2px; --r-sm:2px; --shadow:4px 4px 0 #00E5FF; --sheet-shadow:0 0 60px rgba(255,45,149,.35), 10px 10px 0 #00E5FF;
+  --dots:.06; --plate-dots:.20; --plate-stroke:2;
+  --fd:'Anton',Impact,sans-serif; --fb:'Barlow',system-ui,sans-serif;
+  --fc:'Barlow Condensed',system-ui,sans-serif; --fm:'Space Mono',monospace;
+  --tt:uppercase; --tr-d:-.01em; --tr-l:.16em; --fw-d:400; --fw-t:700;
+}
 [data-theme="case"]{
   --bg:#08080A; --bg-glow:rgba(255,212,0,.07);
   --surface:#15171C; --surface-2:#1E2128; --surface-3:#000;
@@ -420,6 +456,41 @@ footer button:hover{color:var(--danger)}
 [data-theme="case"] .codebox{border:2px solid var(--news)}
 [data-theme="case"] .qrbox{border:3px solid var(--news);box-shadow:5px 5px 0 #000}
 
+/* series switch */
+.seriesseg{display:inline-flex;margin-bottom:18px}
+.seriesseg button{padding:9px 18px;font-size:12px}
+
+/* newsprint: light tabloid, ink borders, red/blue offsets */
+[data-theme="newsprint"] h1{text-shadow:3px 3px 0 #1D4ED8}
+[data-theme="newsprint"] h1 em{color:var(--accent);text-shadow:3px 3px 0 #14141A}
+[data-theme="newsprint"] .bar{border:3px solid #14141A;box-shadow:5px 5px 0 var(--accent)}
+[data-theme="newsprint"] .entry,[data-theme="newsprint"] .hcard{border:2px solid #14141A;box-shadow:4px 4px 0 rgba(20,20,26,.9)}
+[data-theme="newsprint"] .entry:hover,[data-theme="newsprint"] .hcard:hover{box-shadow:6px 6px 0 var(--accent);transform:translate(-2px,-2px)}
+[data-theme="newsprint"] .ph-head{background:var(--accent);color:#FFFDF7;padding:10px 14px;border:3px solid #14141A;box-shadow:5px 5px 0 #1D4ED8}
+[data-theme="newsprint"] .ph-title,[data-theme="newsprint"] .ph-num{color:#FFFDF7}
+[data-theme="newsprint"] .ph-sub{color:rgba(255,253,247,.85)}
+[data-theme="newsprint"] .ph-bar{background:rgba(0,0,0,.35);border:2px solid #14141A}
+[data-theme="newsprint"] .ph-bar i{background:#1D4ED8}
+[data-theme="newsprint"] .phase::before{background:var(--accent);opacity:.5;width:3px}
+[data-theme="newsprint"] .sheet{border:3px solid #14141A}
+[data-theme="newsprint"] .act,[data-theme="newsprint"] .addbtn{border:2px solid #14141A;box-shadow:3px 3px 0 #1D4ED8}
+[data-theme="newsprint"] .tick{background:#FFFDF7;border-color:#14141A}
+[data-theme="newsprint"] .codebox{color:#1D4ED8}
+[data-theme="newsprint"] .seal .ring{stroke:var(--danger)}
+[data-theme="newsprint"] .seal text{fill:var(--danger)}
+
+/* spider-verse: neon, offset colour fringing */
+[data-theme="spiderverse"] h1{text-shadow:3px 0 0 #00E5FF,-3px 0 0 rgba(255,45,149,.7)}
+[data-theme="spiderverse"] h1 em{color:#00E5FF;text-shadow:3px 0 0 var(--accent),-3px 0 0 rgba(0,229,255,.6)}
+[data-theme="spiderverse"] .bar{border:1px solid var(--line);box-shadow:0 0 24px rgba(255,45,149,.22)}
+[data-theme="spiderverse"] .ph-head{border-left:4px solid var(--accent);padding-left:12px}
+[data-theme="spiderverse"] .ph-title{text-shadow:2px 0 0 rgba(0,229,255,.65)}
+[data-theme="spiderverse"] .entry:hover,[data-theme="spiderverse"] .hcard:hover{box-shadow:0 0 22px rgba(255,45,149,.35),4px 4px 0 #00E5FF}
+[data-theme="spiderverse"] .phase::before{background:linear-gradient(180deg,#FF2D95,#00E5FF);opacity:.8}
+[data-theme="spiderverse"] .ph-bar i{background:linear-gradient(90deg,#FF2D95,#00E5FF)}
+[data-theme="spiderverse"] .flag.core{box-shadow:2px 0 0 #00E5FF}
+[data-theme="spiderverse"] .sim-h,[data-theme="spiderverse"] .by{text-shadow:1px 0 0 rgba(0,229,255,.5)}
+
 @media (max-width:560px){
   .e-syn{display:none}
   .bar{gap:6px}
@@ -439,6 +510,10 @@ footer button:hover{color:var(--danger)}
 
 <div class="wrap">
 <header>
+  <div class="seg seriesseg" role="group" aria-label="Series">
+    <button data-series="batman" aria-pressed="true">Batman</button>
+    <button data-series="spider" aria-pressed="false">Spider-Man</button>
+  </div>
   <div class="masthead">
     <h1>The Long <em>Read</em></h1>
     <div class="dial">
@@ -467,11 +542,7 @@ footer button:hover{color:var(--danger)}
       <button data-view="vertical" aria-pressed="true">List</button>
       <button data-view="horizontal" aria-pressed="false">Track</button>
     </div>
-    <div class="seg" role="group" aria-label="Theme">
-      <button data-theme-btn="comic" aria-pressed="true">Comic</button>
-      <button data-theme-btn="modern" aria-pressed="false">Modern</button>
-      <button data-theme-btn="case" aria-pressed="false">Case File</button>
-    </div>
+    <div class="seg" id="themeSeg" role="group" aria-label="Theme"></div>
     <button class="tog" id="coreOnly" aria-pressed="false">Core only</button>
     <button class="tog" id="realToggle" aria-pressed="true">Real covers</button>
     <button class="tog" id="openSync">Sync</button>
@@ -506,7 +577,7 @@ footer button:hover{color:var(--danger)}
 <div class="toast" id="toast"></div>
 
 <script>
-const PHASES = [
+const BPHASES = [
  ["Foundation","Before the Bat-timeline proper","#0E1730","#4E6FA8"],
  ["Year One Era","The first years in the cowl","#2A1B10","#C9822E"],
  ["The Batfamily Assembles","Robins, Batgirls, and the first losses","#0F2226","#2F9E8F"],
@@ -520,7 +591,7 @@ const PHASES = [
  ["Skippable","Logged for completeness. Not recommended.","#141416","#5A5A66"]
 ];
 
-const RAW = [
+const BRAW = [
 [0,"Crisis on Infinite Earths","Wolfman & Pérez",1985,12,"The multiverse collapses into one. Batman's role is small, but every later Crisis assumes you've read it.","event crossover jl cosmic",0],
 
 [1,"Batman: The Knight","Zdarsky & Di Giandomenico",2022,10,"Bruce's globe-spanning training years — every teacher, every failure, before the first flight over Gotham.","origin bruce ras training",0],
@@ -746,14 +817,180 @@ const RAW = [
 ];
 
 
-const BOOKS = RAW.map((r,i)=>({
-  id:'b'+i, phase:r[0], title:r[1], by:r[2], year:r[3], issues:r[4],
-  syn:r[5], tags:r[6].split(' '), flag:r[7], custom:false
-}));
+const SPHASES = [
+ ["Foundation","Eleven pages in 1962","#2A0A0E","#E62429"],
+ ["The Ditko Era","1962–1966 · the rogues arrive","#17224A","#4A7BD4"],
+ ["The Romita Era","1966–1972 · Goblin unmasked, Gwen and MJ","#2B0E24","#C44BA0"],
+ ["The Bronze Age","1973–1983 · the bridge, and the fall","#23180A","#D08A2E"],
+ ["The Black Suit","1984–1989 · Secret Wars, the symbiote, Kraven","#0B0B0E","#8A8F9A"],
+ ["The Nineties","1990–1998 · Venom, Carnage and the clones","#150A22","#8A3FD1"],
+ ["Ultimate Spider-Man","2000–2011 · the parallel retelling","#0B2038","#3FA9E0"],
+ ["The JMS Era","2001–2007 · totems, Civil War, One More Day","#2A1010","#C4303A"],
+ ["Brand New Day","2008–2012 · single again, and hunted","#0F2E20","#3FC47A"],
+ ["Superior & Spider-Verse","2013–2017 · Otto's turn and the multiverse","#1A0C2E","#A855F7"],
+ ["Miles Morales","2011–now · Brooklyn's Spider-Man","#0C0910","#E5203C"],
+ ["Modern Era","2018–now · Spencer, Wells, and a new Ultimate line","#101820","#2FB6C4"],
+ ["Alternates & Elseworlds","Outside continuity — read whenever","#191919","#B8B0A0"],
+ ["Skippable","Logged for completeness. Not recommended.","#141416","#5A5A66"]
+];
+
+const SRAW = [
+[0,"Amazing Fantasy #15","Lee & Ditko",1962,1,"Eleven pages that invent the modern superhero: a bullied kid, a spider bite, and an uncle who dies because Peter did nothing.","peter origin tragedy uncle-ben",1],
+
+[1,"The Amazing Spider-Man (#1–19)","Lee & Ditko",1963,19,"The rogues gallery arrives almost fully formed — Chameleon, Vulture, Doc Ock, Sandman, Lizard, Electro, Mysterio, the Goblin.","peter doc-ock goblin jjj origin teen",0],
+[1,"Amazing Spider-Man Annual #1: The Sinister Six","Lee & Ditko",1964,1,"The first supervillain team-up in comics, and the template every one since has copied.","doc-ock peter goblin",0],
+[1,"The Master Planner Saga (#31–33)","Lee & Ditko",1965,3,"Pinned under collapsed machinery with May dying above him, Peter lifts the impossible. The most reprinted sequence in the character's history.","peter doc-ock aunt-may tragedy",1],
+[1,"Ditko's Final Issues (#34–38)","Lee & Ditko",1966,5,"The Molten Man, the Looter, and a Peter who has finally stopped apologising for existing.","peter teen",0],
+
+[2,"In the Clutches of the Green Goblin (#39–40)","Lee & Romita Sr.",1966,2,"Norman Osborn unmasked. Spider-Man's first enemy who knows exactly where he lives.","goblin norman peter harry",1],
+[2,"Spider-Man No More! (#50)","Lee & Romita Sr.",1967,1,"Peter quits, and the Kingpin arrives to fill the vacuum. The costume-in-the-bin image every adaptation steals.","peter kingpin",1],
+[2,"The Death of Captain Stacy (#88–92)","Lee & Romita Sr.",1970,5,"Doc Ock brings a building down and Gwen's father dies knowing exactly who Peter is.","peter gwen doc-ock tragedy",0],
+[2,"The Drug Trilogy (#96–98)","Lee & Romita Sr.",1971,3,"Harry's addiction, published without Comics Code approval — and effectively the end of the Code's authority.","harry peter goblin",1],
+[2,"The Six Arms Saga (#100–102)","Conway & Kane",1971,3,"Peter tries to cure himself and grows four extra arms instead. Morbius arrives.","peter horror",0],
+
+[3,"The Night Gwen Stacy Died (#121–122)","Conway, Kane & Romita Sr.",1973,2,"The Goblin throws Gwen off a bridge, and the snap at the bottom is Spider-Man's own webline. The end of the Silver Age.","gwen goblin norman peter tragedy mj",1],
+[3,"The Punisher's First Appearance (#129)","Conway & Andru",1974,1,"Frank Castle debuts, hired to kill Spider-Man on bad information.","peter punisher street",0],
+[3,"The Original Clone Saga (#144–151)","Conway & Andru",1975,8,"The Jackal's revenge produces a second Peter Parker. Tight, contained, and the seed of a far worse idea twenty years later.","clone peter gwen",0],
+[3,"The Hobgoblin Saga (#238–251)","Stern & Romita Jr.",1983,14,"A new Goblin who is smarter about it, and a mystery its author was never allowed to finish properly.","goblin hobgoblin peter",0],
+[3,"Nothing Can Stop the Juggernaut (#229–230)","Stern & Romita Jr.",1982,2,"Spider-Man cannot beat the Juggernaut, and keeps getting up anyway. The definitive statement of what he is.","peter",1],
+[3,"The Kid Who Collects Spider-Man (#248)","Stern & Zeck",1984,1,"Spider-Man visits a dying boy and tells him everything. Eight pages, and it wrecks people.","peter tragedy",1],
+
+[4,"Secret Wars (1984)","Shooter & Zeck",1984,12,"Marvel's heroes abducted to Battleworld. Spider-Man comes home wearing a black suit that turns out not to be cloth.","event crossover symbiote peter avengers",0],
+[4,"The Alien Costume Saga (#252–259)","DeFalco, Stern & Frenz",1984,8,"The black suit is alive, it has been feeding on him while he sleeps, and getting rid of it is worse than keeping it.","symbiote peter venom",1],
+[4,"The Death of Jean DeWolff","DeMatteis & Buscema",1985,4,"A friend is murdered and Spider-Man very nearly stops holding back. Daredevil has to physically talk him down.","peter daredevil tragedy crime street",1],
+[4,"Kraven's Last Hunt","DeMatteis & Zeck",1987,6,"Kraven beats him, buries him alive, and takes his place for a fortnight. The best Spider-Man story ever told.","kraven peter mj tragedy horror",1],
+[4,"Spider-Man vs. Wolverine","Owsley & Williams",1987,1,"Berlin, espionage, and an ending Peter never really recovers from.","peter xmen tragedy",0],
+[4,"The Wedding (Annual #21)","Shooter & Ryan",1987,1,"Peter and Mary Jane marry — the status quo Marvel then spent twenty years trying to undo.","peter mj romance",0],
+[4,"Venom: Birth of Venom (#298–315)","Michelinie & McFarlane",1988,18,"The symbiote finds Eddie Brock, who hates Peter for reasons that are entirely his own fault.","venom symbiote peter",1],
+[4,"Acts of Vengeance (#326–329)","Michelinie & Larsen",1989,4,"The villains swap opponents, and Spider-Man briefly holds cosmic power he has no idea what to do with.","event crossover peter",0],
+
+[5,"Spider-Man: Torment (#1–5)","Todd McFarlane",1990,5,"The best-selling comic of its era. Mostly atmosphere, sound effects and the Lizard — but the atmosphere is superb.","peter horror",0],
+[5,"Maximum Carnage","Various",1993,14,"Carnage assembles a family of psychopaths and Spider-Man needs half of Marvel to stop them.","carnage venom peter crossover event",0],
+[5,"Untold Tales of Spider-Man","Busiek & Olliffe",1995,25,"New stories slotted between the original Lee/Ditko issues. Quietly one of the best Spider-Man runs ever published.","peter teen",1],
+[5,"The Clone Saga","Various",1994,100,"Ben Reilly returns and Marvel spends two years arguing about which Peter is the real one. Enormous, chaotic, historically unavoidable.","clone peter ben-reilly",0],
+[5,"Spider-Man: Revelations","Various",1996,4,"The Clone Saga ends, Norman Osborn comes back from the dead, and everything quietly resets.","clone norman goblin peter",0],
+
+[6,"Ultimate Spider-Man: Power and Responsibility","Bendis & Bagley",2000,7,"The origin retold for a new century — slower, funnier and far more human. Still the best modern entry point.","ultimate peter origin teen mj",1],
+[6,"Ultimate Spider-Man: Learning Curve → Double Trouble","Bendis & Bagley",2001,14,"Kingpin, Doc Ock, and a Peter who is visibly fifteen and completely out of his depth.","ultimate peter kingpin doc-ock teen",0],
+[6,"Ultimate Six","Bendis & Hairsine",2003,7,"The Ultimate Sinister Six against the Ultimates. Norman Osborn at his most genuinely frightening.","ultimate norman goblin event",0],
+[6,"Ultimate Spider-Man: Hobgoblin → Ultimate Clone Saga","Bendis & Bagley",2005,25,"Harry's turn, then the Ultimate line's own pass at the clone mess — much tighter than the original.","ultimate harry clone peter",0],
+[6,"Ultimate Spider-Man: Death of Spider-Man","Bendis, Bagley & Pichelli",2011,7,"Peter Parker dies defending his family, at the close of an eleven-year run by the same two people.","ultimate peter tragedy mj",1],
+
+[7,"Amazing Spider-Man: Coming Home","Straczynski & Romita Jr.",2001,6,"Ezekiel, Morlun, and the suggestion that the spider chose Peter rather than the other way round.","peter morlun spiderverse",1],
+[7,"Amazing Spider-Man #36","Straczynski & Romita Jr.",2001,1,"The black-cover 9/11 issue. Almost wordless, and it still lands.","peter",0],
+[7,"Amazing Spider-Man: Until the Stars Turn Cold","Straczynski & Romita Jr.",2002,6,"Peter and MJ rebuild, with Doctor Strange along for one perfect birthday issue.","peter mj romance",0],
+[7,"Spider-Man: Blue","Loeb & Sale",2002,6,"Peter tapes a message to Gwen on Valentine's Day and remembers everything. Elegiac, and gorgeous.","peter gwen mj romance tragedy",1],
+[7,"Amazing Spider-Man: Sins Past","Straczynski & Deodato",2004,6,"Gwen Stacy secretly had Norman Osborn's twins. Widely loathed, permanently referenced.","gwen norman peter",0],
+[7,"Spider-Man: The Other","Straczynski, David & Jenkins",2005,12,"Peter dies, moults, and comes back with stingers. Divisive, and largely walked back.","peter crossover",0],
+[7,"Civil War","Millar & McNiven",2006,7,"Spider-Man unmasks on live television for Tony Stark, then realises he has backed the wrong side entirely.","event crossover peter avengers mj",1],
+[7,"Amazing Spider-Man: Back in Black","Straczynski & Garney",2007,5,"Aunt May is shot by a sniper aiming at Peter. The black suit returns, and this time he means it.","peter aunt-may kingpin tragedy symbiote",0],
+[7,"Amazing Spider-Man: One More Day","Straczynski & Quesada",2007,4,"Peter and MJ trade their marriage to Mephisto to save May's life. The most argued-about Marvel story of the century.","peter mj aunt-may tragedy",0],
+
+[8,"Amazing Spider-Man: Brand New Day","Slott, Gale, Wells & Various",2008,20,"Thrice-monthly, single Peter, an entirely new supporting cast. Much better than its premise deserved.","peter humor",0],
+[8,"Amazing Spider-Man: New Ways to Die","Slott & Romita Jr.",2008,6,"Norman's Thunderbolts hunt Spider-Man through the city while Venom and Anti-Venom tear at each other.","norman venom peter goblin",1],
+[8,"Amazing Spider-Man: American Son","Kelly & Siqueira",2009,5,"Harry Osborn, his father's Dark Reign, and the suit of armour offered as a gift.","harry norman goblin peter",0],
+[8,"Amazing Spider-Man: The Gauntlet","Various",2009,20,"Every classic rogue rebuilt and sent at Peter one after another, with no let-up and no rest.","peter",0],
+[8,"Amazing Spider-Man: Grim Hunt","Kelly & Lark",2010,5,"The Kravinoff family resurrect Kraven using spider blood. A direct and worthy sequel to Last Hunt.","kraven peter tragedy horror",1],
+[8,"Amazing Spider-Man: Big Time","Slott & Ramos",2010,6,"Peter gets a real job at Horizon Labs and starts inventing properly. The run finds its voice.","peter",0],
+[8,"Spider-Island","Slott & Ramos",2011,10,"Everyone in Manhattan gets spider powers. Very silly, very well executed.","peter event crossover",0],
+[8,"Amazing Spider-Man: Ends of the Earth","Slott & Stegman",2012,6,"A dying Doctor Octopus holds the planet hostage. Setup for what comes next.","doc-ock peter event",0],
+[8,"Amazing Spider-Man: Dying Wish (#698–700)","Slott & Camuncoli",2012,3,"Otto Octavius swaps bodies with Peter Parker and wins outright. Then it gets interesting.","doc-ock peter tragedy",1],
+
+[9,"Superior Spider-Man","Slott, Stegman & Camuncoli",2013,33,"Doctor Octopus is Spider-Man and, infuriatingly, better at it. One of Marvel's boldest sustained bets.","doc-ock peter",1],
+[9,"The Superior Foes of Spider-Man","Spencer & Lieber",2013,17,"Boomerang and four other losers try to run a gang. The funniest Marvel book of the decade.","humor street",1],
+[9,"Original Sin: Silk (#1–4)","Slott & Camuncoli",2014,4,"Cindy Moon, bitten by the same spider and locked away ever since.","peter silk",0],
+[9,"Spider-Verse","Slott & Coipel",2014,12,"Morlun's family hunt every Spider across the multiverse. Where Spider-Gwen and Spider-Punk come from.","spiderverse event crossover peter miles gwen morlun",1],
+[9,"Edge of Spider-Verse","Various",2014,5,"Five one-shots, one of which introduced Spider-Gwen and reorganised Marvel's merchandise department.","spiderverse gwen noir",0],
+[9,"Spider-Men","Bendis & Pichelli",2012,5,"Peter falls into the Ultimate universe and meets the boy who replaced him.","peter miles ultimate crossover",1],
+[9,"Secret Wars (2015)","Hickman & Ribic",2015,9,"The multiverse collapses into Battleworld. Miles ends up in the main universe when it reassembles.","event crossover miles cosmic",0],
+[9,"Spider-Man: Renew Your Vows","Slott & Stegman",2015,5,"Peter and MJ, still married, with a daughter. The Secret Wars tie-in that proved the demand was real.","peter mj elseworld",0],
+[9,"Amazing Spider-Man: Worldwide","Slott & Camuncoli",2015,32,"Parker Industries, a globe-trotting Peter, and a Doc Ock ghost in the machine.","peter doc-ock",0],
+[9,"Dead No More: The Clone Conspiracy","Slott & Cheung",2016,5,"The Jackal returns offering everyone their dead back. Far better than the nineties attempt.","clone peter gwen",0],
+[9,"Spider-Men II","Bendis & Pichelli",2017,5,"The sequel, and the answer to what happened to this universe's Miles Morales.","peter miles",0],
+
+[10,"Ultimate Comics Spider-Man: Who Is Miles Morales?","Bendis & Pichelli",2011,5,"A Brooklyn kid with a scholarship place, a spider bite he never asked for, and a dead hero to live up to.","miles ultimate origin teen",1],
+[10,"Ultimate Comics Spider-Man: Divided We Fall","Bendis & Marquez",2012,12,"Miles' first real year in the suit, and the truth about his uncle.","miles ultimate teen",0],
+[10,"Cataclysm: The Ultimates' Last Stand","Bendis & Marquez",2013,5,"Galactus arrives in the Ultimate universe, with Miles at the centre of the response.","miles ultimate event",0],
+[10,"Miles Morales: Ultimate Spider-Man","Bendis & Marquez",2014,12,"The final Ultimate run before that universe ends — and the return of a Peter Parker.","miles ultimate peter",0],
+[10,"Spider-Man: Miles Morales (2016)","Bendis & Pichelli",2016,21,"Miles in the main Marvel universe: school, Ganke, the Avengers' orbit, and a grandmother who notices things.","miles teen avengers",1],
+[10,"Miles Morales: Spider-Man","Ahmed & Garrón",2018,42,"The definitive Miles solo — Brooklyn, family, the Assessor, and a clone called Shift.","miles teen clone",1],
+[10,"Miles Morales: Spider-Man — Great Responsibility","Ahmed & Garrón",2019,5,"Miles against Ultimatum, and the question of whether he is allowed an identity of his own.","miles teen",0],
+[10,"Miles Morales: Spider-Man (2022)","Ziglar & Vicentini",2022,18,"An older, far more capable Miles dealing with the fallout of his own successes.","miles",0],
+
+[11,"Peter Parker: The Spectacular Spider-Man","Zdarsky & Kubert",2017,16,"Warm, funny, small-scale Spider-Man with a superb Human Torch team-up.","peter humor street",0],
+[11,"Amazing Spider-Man: Back to Basics","Spencer & Ottley",2018,10,"Peter and MJ back together, Boomerang as a flatmate, and a run that visibly likes its own characters.","peter mj humor",1],
+[11,"Venom: Rex","Cates & Stegman",2018,6,"The symbiote's real origin, and the run that made Venom a genuine A-lister again.","venom symbiote horror",0],
+[11,"Friendly Neighborhood Spider-Man","Tom Taylor & Cabal",2019,14,"Small-scale, warm and street-level. A perfect self-contained run.","peter street humor",1],
+[11,"Amazing Spider-Man: Hunted","Spencer & Ottley",2019,7,"Kraven's clone hunts animal-themed villains through Central Park. A genuinely tragic ending.","kraven peter tragedy",0],
+[11,"Absolute Carnage","Cates & Stegman",2019,5,"Carnage comes for every former symbiote host at once. Spider-Man is central to it.","carnage venom symbiote event crossover",0],
+[11,"Amazing Spider-Man: Last Remains","Spencer & Gleason",2020,6,"Kindred, Harry Osborn, and the payoff to two years of very patient setup.","harry peter goblin horror",0],
+[11,"King in Black","Cates & Stegman",2020,5,"Knull invades Earth. Large-scale symbiote event with heavy Spider-Man involvement.","venom symbiote event crossover cosmic",0],
+[11,"Amazing Spider-Man: Sinister War","Spencer & Vicentini",2021,4,"Every Sinister grouping at once, and Kindred's plan finally laid bare.","peter goblin event",0],
+[11,"Devil's Reign","Zdarsky & Checchetto",2021,6,"Kingpin as mayor outlaws vigilantes. Spider-Man is a leading supporting player.","kingpin event crossover peter street",0],
+[11,"Amazing Spider-Man: Beyond","Various",2021,12,"Ben Reilly takes the job while Peter recovers. Considerably better than it had any right to be.","ben-reilly peter clone",0],
+[11,"Dark Web","Wells, Percy & Various",2022,10,"Madelyne Pryor and Chasm — the Ben Reilly fallout — come for New York together.","ben-reilly peter xmen crossover event",0],
+[11,"Amazing Spider-Man: Gang War","Wells & Various",2023,10,"New York's crime families go to war and every street-level hero takes a block.","peter kingpin event crossover street",0],
+[11,"Spider-Boy","Slott & Sandoval",2023,15,"Bailey Briggs, the sidekick everybody forgot existed. Charming, and far better than the pitch.","humor teen",0],
+[11,"Ultimate Spider-Man (2024)","Hickman & Checchetto",2024,18,"A forty-year-old Peter Parker, married with children, becoming Spider-Man for the first time. Superb.","ultimate peter mj origin",1],
+
+[12,"Spider-Man: Life Story","Zdarsky & Bagley",2019,6,"One issue per decade, with Peter ageing in real time from 1962 to 2019. Essential.","elseworld peter mj tragedy",1],
+[12,"Spider-Gwen / Ghost-Spider","Latour, Rodríguez & Various",2015,60,"Gwen Stacy's world, the best costume design in modern Marvel, and a genuinely good soundtrack.","gwen spiderverse",1],
+[12,"Spider-Man Noir","Hine, Sapolsky & Di Giandomenico",2009,4,"1933, Depression-era New York, and a Spider-Man who carries a gun.","elseworld noir",0],
+[12,"Spider-Man 2099","Peter David & Leonardi",1992,46,"Miguel O'Hara in a corporate cyberpunk future. Holds up remarkably well.","elseworld cosmic",0],
+[12,"Spider-Man: Reign","Kaare Andrews",2006,4,"An old, broken Peter in a fascist New York. Spider-Man's Dark Knight Returns, for better and worse.","elseworld tragedy mj",0],
+[12,"Spider-Man Loves Mary Jane","McKeever & Miyazawa",2005,20,"High-school romance told from MJ's point of view. Delightful, and completely standalone.","mj teen romance elseworld humor",0],
+[12,"Marvel Adventures Spider-Man","Various",2005,60,"All-ages, self-contained, consistently excellent. Ideal for dipping into anywhere.","elseworld humor teen",0],
+[12,"Spider-Man/Deadpool","Kelly & McGuinness",2016,50,"Exactly what it says on the cover. Very funny, and occasionally moving.","humor elseworld",0],
+[12,"Spider-Punk","Ziglar & Bazaldua",2022,5,"Hobie Brown tears down a fascist America with a guitar and a very good attitude.","spiderverse elseworld humor",0],
+[12,"Spider-Man: India","Sharad Devarajan & Jeevan Kang",2004,4,"Pavitr Prabhakar's Mumbai, later imported wholesale into Across the Spider-Verse.","elseworld spiderverse",0],
+[12,"Spidey","Robbie Thompson & Bengal",2015,12,"A modern retelling of the early years, beautifully drawn and perfectly pitched.","elseworld teen peter",0],
+[12,"Spider-Man: Fever","Brendan McCarthy",2010,3,"Steve Ditko by way of psychedelia. Very strange, very pretty.","elseworld art",0],
+[12,"Marvel Zombies","Kirkman & Phillips",2005,5,"Contains one of the most quoted Spider-Man moments in any alternate universe.","elseworld horror",0],
+[12,"What If? Spider-Man","Various",1977,10,"The best of the alternate-outcome one-shots, including the one where Gwen lives.","elseworld gwen",0],
+
+[13,"Spider-Man: Chapter One","John Byrne",1998,12,"A retelling that rewrote the origin badly and was quietly erased from continuity.","origin skip",2],
+[13,"The Gathering of Five / The Final Chapter","Mackie & Byrne",1998,6,"Norman's convoluted return and a Peter retirement that lasted months.","norman skip",2],
+[13,"Howard Mackie's Amazing Spider-Man","Mackie & Byrne",1999,30,"The post-Clone-Saga relaunch nobody defends.","skip",2],
+[13,"Spider-Man: Identity Crisis","Various",1998,4,"Four new identities, four forgettable arcs.","skip",2],
+[13,"Spider-Man: Maximum Clonage","Various",1995,2,"The Clone Saga at its most incoherent.","clone skip",2],
+[13,"Spider-Man: The Final Adventure","Michelinie & Various",1995,4,"Anticlimactic in every direction.","skip",2],
+[13,"Trouble","Millar & Dodson",2003,5,"An Aunt May teen-pregnancy retcon, abandoned almost immediately.","aunt-may skip",2],
+[13,"Ultimatum","Loeb & Finch",2008,5,"Kills half the Ultimate universe to no purpose.","ultimate event skip",2],
+[13,"Spider-Man: One Moment in Time","Quesada",2010,4,"Explains the mechanics of One More Day. Somehow makes it worse.","peter mj skip",2],
+[13,"Sins Rising","Various",2020,6,"Sin-Eater filler between the better Spencer arcs.","skip",2]
+];
+
+const CATALOG={
+  batman:{key:'batman', short:'Batman', h1:'The Long <em>Read</em>', doc:'The Long Read',
+    tagline:'A chronological Batman reading ledger — Year One to now, plus the Batfamily, the crossovers and the Elseworlds.',
+    phases:BPHASES, raw:BRAW, idp:'b', dial:'bat', defTheme:'comic',
+    themes:[['comic','Comic'],['modern','Modern'],['case','Case File']],
+    seed:['Batman: Year One','Batman: Zero Year','Batman: Venom','Batman: The Long Halloween']},
+  spider:{key:'spider', short:'Spider-Man', h1:'With Great <em>Power</em>', doc:'With Great Power',
+    tagline:'A chronological Spider-Man reading ledger — Amazing Fantasy #15 to now, plus Miles, the Ultimate line, the events and the alternates.',
+    phases:SPHASES, raw:SRAW, idp:'s', dial:'spider', defTheme:'newsprint',
+    themes:[['newsprint','Newsprint'],['webhead','Modern'],['spiderverse','Spider-Verse']],
+    seed:[]}
+};
+let series='batman', PHASES=BPHASES, BOOKS=[];
+function loadSeries(k){
+  series=k; const c=CATALOG[k];
+  PHASES=c.phases;
+  BOOKS=c.raw.map((r,i)=>({id:c.idp+i,phase:r[0],title:r[1],by:r[2],year:r[3],
+    issues:r[4],syn:r[5],tags:r[6].split(' '),flag:r[7],custom:false}));
+  document.querySelector('h1').innerHTML=c.h1;
+  document.querySelector('.tagline').textContent=c.tagline;
+  document.title=c.doc+' — a reading chronology';
+  document.querySelectorAll('[data-series]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.series===k));
+  document.querySelector('#themeSeg').innerHTML=c.themes
+    .map(([v,l])=>`<button data-theme-btn="${v}">${l}</button>`).join('');
+}
+
 
 /* ══ STATE ═════════════════════════════════════════════ */
-const SEED=['Batman: Year One','Batman: Zero Year','Batman: Venom','Batman: The Long Halloween'];
-const KEY='longread:state:v2', COVER_KEY='longread:covers:v1', AI_KEY='longread:ai:v1';
+const SERIES_KEY='longread:series';
+const COVER_KEY='longread:covers:v1', AI_KEY='longread:ai:v1';
+const stateKey=()=>'longread:state:v3:'+series;
 
 let state={read:[],custom:[],seeded:false,covers:{},real:true,theme:'comic',view:'vertical'};
 let all=BOOKS.slice(), filter='all', coreOnly=false, query='', memoryOnly=false;
@@ -765,21 +1002,24 @@ const isRead=id=>state.read.includes(id);
 
 async function load(){
   Store.init();
-  try{ const r=await Store.get(KEY); if(r) Object.assign(state,JSON.parse(r)); }catch(e){}
+  try{ const sv=await Store.get(SERIES_KEY); if(sv&&CATALOG[sv]) series=sv; }catch(e){}
+  loadSeries(series);
+  try{ const r=await Store.get(stateKey()); if(r) Object.assign(state,JSON.parse(r)); }catch(e){}
   state.read=state.read||[]; state.custom=state.custom||[]; state.covers=state.covers||{};
   realOn = state.real!==false;
   try{ const c=await Store.get(COVER_KEY); if(c) coverCache=JSON.parse(c); }catch(e){}
   try{ const a=await Store.get(AI_KEY); if(a) aiCache=JSON.parse(a); }catch(e){}
   if(!state.seeded){
-    state.read=BOOKS.filter(b=>SEED.includes(b.title)).map(b=>b.id);
+    state.read=BOOKS.filter(b=>CATALOG[series].seed.includes(b.title)).map(b=>b.id);
     state.seeded=true; save();
   }
-  applyTheme(state.theme||'comic'); applyView(state.view||'vertical');
+  applyTheme(state.theme||CATALOG[series].defTheme); applyView(state.view||'vertical');
+  bindThemeButtons();
   $('#realToggle').setAttribute('aria-pressed',realOn);
   rebuild(); render();
 }
 async function save(){
-  const ok=await Store.set(KEY,JSON.stringify(state));
+  const ok=await Store.set(stateKey(),JSON.stringify(state));
   if(!ok&&!memoryOnly){ memoryOnly=true; toast('Not saved — export a code to keep it'); }
 }
 function persistCovers(){ clearTimeout(cvT); cvT=setTimeout(()=>Store.set(COVER_KEY,JSON.stringify(coverCache)),1500); }
@@ -796,6 +1036,14 @@ const themeVal=n=>getComputedStyle(document.documentElement).getPropertyValue(n)
 /* ══ COVER PLATES ══════════════════════════════════════ */
 function motifFor(tags){
   const t=tags.join(' ');
+  if(series==='spider'){
+    if(/venom|carnage|symbiote/.test(t)) return 'fangs';
+    if(/miles/.test(t)) return 'eyes';
+    if(/spiderverse|morlun|ultimate/.test(t)) return 'web';
+    if(/event|cosmic|crossover|avengers|xmen/.test(t)) return 'star';
+    if(/horror|kraven|tragedy|skip/.test(t)) return 'skull';
+    return 'spider';
+  }
   if(/\bjoker\b|harley/.test(t)) return 'card';
   if(/owls/.test(t)) return 'owl';
   if(/damian|dick|tim|jason|steph|duke|batfam/.test(t)) return 'shield';
@@ -811,7 +1059,11 @@ const MOTIF={
   owl:'<path d="M18 32Q50 8 82 32q6 30-32 56Q12 62 18 32z"/><circle cx="36" cy="42" r="9" fill="#000" opacity=".5"/><circle cx="64" cy="42" r="9" fill="#000" opacity=".5"/>',
   star:'<path d="M50 8 62 38 94 38 68 57 78 89 50 70 22 89 32 57 6 38 38 38z"/>',
   skull:'<path d="M50 12c22 0 32 15 32 32 0 12-6 18-6 26 0 6-10 10-26 10s-26-4-26-10c0-8-6-14-6-26 0-17 10-32 32-32z"/><circle cx="37" cy="46" r="9" fill="#000" opacity=".55"/><circle cx="63" cy="46" r="9" fill="#000" opacity=".55"/>',
-  claw:'<path d="M22 12 34 12 46 88 34 88z"/><path d="M44 8 56 8 68 84 56 84z"/><path d="M66 14 78 14 90 90 78 90z"/>'
+  claw:'<path d="M22 12 34 12 46 88 34 88z"/><path d="M44 8 56 8 68 84 56 84z"/><path d="M66 14 78 14 90 90 78 90z"/>',
+  spider:'<ellipse cx="50" cy="54" rx="10" ry="15"/><circle cx="50" cy="34" r="8"/><g fill="none" stroke="__AC__" stroke-width="4" stroke-linecap="round"><path d="M40 44 24 33 12 39M40 52 20 52 8 60M40 60 22 68 14 80M43 67 33 79 27 91M60 44 76 33 88 39M60 52 80 52 92 60M60 60 78 68 86 80M57 67 67 79 73 91"/></g>',
+  eyes:'<path d="M46 33c-11-7-28-4-36 7-6 9-3 21 8 25 13 4 27-4 30-16 2-7 2-13-2-16z"/><path d="M54 33c11-7 28-4 36 7 6 9 3 21-8 25-13 4-27-4-30-16-2-7-2-13 2-16z"/>',
+  web:'<g fill="none" stroke="__AC__" stroke-width="3"><path d="M50 6v88M6 50h88M19 19 81 81M81 19 19 81"/><path d="M50 17 74 29 83 50 74 71 50 83 26 71 17 50 26 29z"/><path d="M50 33 64 41 69 50 64 59 50 67 36 59 31 50 36 41z"/></g>',
+  fangs:'<path d="M12 26h76v12L76 56l-7-11-7 13-7-13-8 13-7-13-7 11L12 38z"/><path d="M20 66l8 12 6-9 7 13 7-11 7 9 7-13 8 11 8-12v18H20z"/>'
 };
 function wrapTitle(t,per){
   const words=t.replace(/[—–]/g,'-').split(' '); const lines=[]; let cur='';
@@ -838,7 +1090,7 @@ function cover(b,big){
 </defs>
 <rect width="300" height="450" fill="${bg}"/><rect width="300" height="450" fill="url(#${uid})"/>
 <rect width="300" height="450" fill="url(#d${uid})"/>
-<g transform="translate(150 188) rotate(${modern?0:rot}) scale(${modern?1.85:2.05}) translate(-50 -50)" fill="${ac}" opacity="${modern?.6:.92}">${motif}</g>
+<g transform="translate(150 188) rotate(${modern?0:rot}) scale(${modern?1.85:2.05}) translate(-50 -50)" fill="${ac}" opacity="${modern?.6:.92}">${motif.replace(/__AC__/g,ac)}</g>
 <rect x="0" y="${450-boxH-14}" width="300" height="${boxH+14}" fill="#07080A" opacity="${modern?.86:.93}"/>
 <rect x="0" y="${450-boxH-15}" width="300" height="${modern?1.5:4}" fill="${caseF?'#C8102E':ac}"/>
 ${text}
@@ -851,7 +1103,7 @@ ${modern?'':'<rect x="2" y="2" width="296" height="446" fill="none" stroke="'+(c
 }
 
 /* ══ REAL COVERS ═══════════════════════════════════════ */
-const STOP=['batman','comics','comic','the','and','vol','volume','book','dark','knight','deluxe','edition','omnibus'];
+const STOP=['batman','spider','spiderman','comics','comic','the','and','vol','volume','book','dark','knight','amazing','deluxe','edition','omnibus'];
 const norm=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const toks=s=>norm(s).split(' ').filter(w=>w.length>3&&!STOP.includes(w));
 
@@ -874,7 +1126,9 @@ async function olFetch(url,ms){
 async function lookupCover(b){
   const clean=b.title.replace(/\s*\(.*?\)\s*/g,' ').replace(/\s*—.*$/,'').replace(/\s*→.*$/,'')
     .replace(/Vol\.?\s*[\d–\-]+/ig,'').replace(/[#:]/g,' ').replace(/\s+/g,' ').trim();
-  const q=/batman|robin|gotham|nightwing|batgirl|joker/i.test(clean)?clean:clean+' batman';
+  const hint=series==='spider'?' spider-man':' batman';
+  const known=series==='spider'?/spider|venom|carnage|miles|gwen|goblin|kraven/i:/batman|robin|gotham|nightwing|batgirl|joker/i;
+  const q=known.test(clean)?clean:clean+hint;
   // title= is markedly faster than the full-text q= path; try it first
   const tries=[
     'https://openlibrary.org/search.json?title='+encodeURIComponent(clean)+'&fields=title,cover_i&limit=6',
@@ -1005,7 +1259,7 @@ function coverLabel(b){
 let IDF=null, SYN=null;
 const SYN_STOP=new Set(('the a an and or of in on to for with his her its their this that then than as at by from into over under after before while '+
  'batman bruce wayne gotham city comic book issue story arc run one first new own who what when very just about goes gets take takes come comes back '+
- 'batmans dark knight not but all any some more most much many own out up down off own is are was were be been being has have had').split(' '));
+ 'batmans dark knight spider spiders parker peter miles morales not but all any some more most much many own out up down off is are was were be been being has have had').split(' '));
 
 function buildIndex(){
   IDF={}; SYN={};
@@ -1182,24 +1436,47 @@ function updateStats(shownCount){
   const pct=total?Math.round(done/total*100):0, C=2*Math.PI*48;
   $('#dialArc').setAttribute('stroke-dasharray',(C*pct/100)+' '+C);
   $('#dialPct').textContent=pct+'%';
-  $('#dialBat').innerHTML=`<g transform="translate(56 56) scale(.42) translate(-50 -50)" opacity="${.2+pct/100*.8}">${MOTIF.bat}</g>`;
+  const dm=MOTIF[CATALOG[series].dial]||MOTIF.bat;
+  $('#dialBat').innerHTML=`<g transform="translate(56 56) scale(.42) translate(-50 -50)" opacity="${.2+pct/100*.8}">${dm.replace(/__AC__/g,'currentColor')}</g>`;
   const left=all.filter(b=>b.flag!==2&&!isRead(b.id)).reduce((a,b)=>a+mins(b.issues),0);
   $('#countline').textContent=`${shownCount} showing · ${done} of ${total} recommended read · about ${Math.round(left/60)} hours left`;
   $('#footStat').textContent=`${all.length} entries · ${state.custom.length} added by you`;
 }
 
 /* ══ VIEW + THEME ══════════════════════════════════════ */
+async function switchSeries(k){
+  if(k===series) return;
+  await Store.set(SERIES_KEY,k);
+  state={read:[],custom:[],seeded:false,covers:{},real:realOn,theme:null,view:state.view};
+  loadSeries(k);
+  try{ const r=await Store.get(stateKey()); if(r) Object.assign(state,JSON.parse(r)); }catch(e){}
+  state.read=state.read||[]; state.custom=state.custom||[]; state.covers=state.covers||{};
+  if(!state.seeded){
+    state.read=BOOKS.filter(b=>CATALOG[k].seed.includes(b.title)).map(b=>b.id);
+    state.seeded=true;
+  }
+  applyTheme(state.theme||CATALOG[k].defTheme);
+  bindThemeButtons(); IDF=null; save(); rebuild(); render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function bindThemeButtons(){
+  $$('[data-theme-btn]').forEach(b=>{
+    b.setAttribute('aria-pressed', b.dataset.themeBtn===state.theme);
+    b.onclick=()=>{ applyTheme(b.dataset.themeBtn); save(); render(); if(sheetId) renderSheet(sheetId); };
+  });
+}
 function applyTheme(t){
-  state.theme=t; document.documentElement.dataset.theme=t;
+  if(!CATALOG[series].themes.some(x=>x[0]===t)) t=CATALOG[series].defTheme;
+  state.theme=t;
+  document.documentElement.dataset.theme=t;
+  document.documentElement.dataset.series=series;
   $$('[data-theme-btn]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.themeBtn===t));
 }
 function applyView(v){
   state.view=v; document.documentElement.dataset.view=v;
   $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));
 }
-$$('[data-theme-btn]').forEach(b=>b.addEventListener('click',()=>{
-  applyTheme(b.dataset.themeBtn); save(); render(); if(sheetId) renderSheet(sheetId);
-}));
+$$('[data-series]').forEach(b=>b.addEventListener('click',()=>switchSeries(b.dataset.series)));
 $$('.seg [data-view]').forEach(b=>b.addEventListener('click',()=>{
   applyView(b.dataset.view); save(); observeCovers();
 }));
@@ -1477,12 +1754,14 @@ function crc16(bytes){
     for(let i=0;i<8;i++) c = (c&0x8000) ? ((c<<1)^0x1021)&0xFFFF : (c<<1)&0xFFFF; }
   return c;
 }
+const SERIES_ORDER=['batman','spider'];
 function exportCode(){
   const n=BOOKS.length, field=new Array(Math.ceil(n/8)).fill(0);
   BOOKS.forEach((b,i)=>{ if(isRead(b.id)) field[i>>3]|=1<<(i&7); });
-  const themeIdx={comic:0,modern:1,case:2}[state.theme]||0;
-  const prefs = themeIdx | (state.view==='horizontal'?4:0) | (realOn?8:0);
-  const body=[1,prefs,...field];
+  const themeIdx=Math.max(0,CATALOG[series].themes.findIndex(t=>t[0]===state.theme));
+  const prefs = themeIdx | (state.view==='horizontal'?4:0) | (realOn?8:0)
+              | (SERIES_ORDER.indexOf(series)<<4);
+  const body=[2,prefs,...field];
   const c=crc16(body);
   const raw=[...body,(c>>8)&255,c&255];
   const s=b32enc(raw);
@@ -1493,16 +1772,22 @@ function importCode(str){
   if(raw.length<4) throw new Error('code is too short');
   const body=raw.slice(0,-2), got=(raw[raw.length-2]<<8)|raw[raw.length-1];
   if(crc16(body)!==got) throw new Error('code failed its checksum — check for a typo');
-  if(body[0]!==1) throw new Error('unrecognised code version');
+  if(body[0]!==1&&body[0]!==2) throw new Error('unrecognised code version');
   const prefs=body[1], field=body.slice(2);
+  const wanted = body[0]===2 ? (SERIES_ORDER[(prefs>>4)&3]||'batman') : 'batman';
+  if(wanted!==series) return switchSeries(wanted).then(()=>applyField(field,prefs));
+  return applyField(field,prefs);
+}
+function applyField(field,prefs){
   const readIds=[];
   BOOKS.forEach((b,i)=>{ if(field[i>>3]!==undefined && (field[i>>3]>>(i&7))&1) readIds.push(b.id); });
   const keptCustom=state.read.filter(id=>id.startsWith('u'));
   state.read=readIds.concat(keptCustom);
-  state.theme=['comic','modern','case'][prefs&3]||'comic';
+  const th=CATALOG[series].themes[prefs&3];
+  state.theme=th?th[0]:CATALOG[series].defTheme;
   state.view=(prefs&4)?'horizontal':'vertical';
   realOn=state.real=!!(prefs&8);
-  applyTheme(state.theme); applyView(state.view);
+  applyTheme(state.theme); applyView(state.view); bindThemeButtons();
   $('#realToggle').setAttribute('aria-pressed',realOn);
   save(); render();
   return readIds.length;
@@ -1630,17 +1915,18 @@ function qrSVG(text,px){
 
 /* ══ BACKUP FILE ═══════════════════════════════════════ */
 function backupBlob(){
-  return JSON.stringify({app:'the-long-read',v:1,saved:new Date().toISOString(),state},null,1);
+  return JSON.stringify({app:'the-long-read',v:2,series,saved:new Date().toISOString(),state},null,1);
 }
 function restoreBackup(text){
   const o=JSON.parse(text);
-  if(o.app!=='the-long-read') throw new Error('not a Long Read backup file');
+  if(o.app!=='the-long-read') throw new Error('not a backup file from this app');
+  if(o.series&&CATALOG[o.series]&&o.series!==series){ Store.set(SERIES_KEY,o.series); loadSeries(o.series); }
   Object.assign(state,o.state||{});
   state.read=state.read||[]; state.custom=state.custom||[]; state.covers=state.covers||{};
   realOn=state.real!==false;
-  applyTheme(state.theme||'comic'); applyView(state.view||'vertical');
-  $('#realToggle').setAttribute('aria-pressed',realOn);
-  save(); rebuild(); render();
+  applyTheme(state.theme||CATALOG[series].defTheme); applyView(state.view||'vertical');
+  bindThemeButtons(); $('#realToggle').setAttribute('aria-pressed',realOn);
+  IDF=null; save(); rebuild(); render();
   return state.read.length;
 }
 
@@ -1658,7 +1944,7 @@ function openSync(){
     <div class="sync-split">
       <div class="qrbox">${svg||'<div class="empty">Too much data for a QR — use the code or a backup file.</div>'}</div>
       <div>
-        <label class="synclab">Transfer code — ${done} books marked read</label>
+        <label class="synclab">${esc(CATALOG[series].short)} — ${done} books marked read</label>
         <div class="codebox" id="codebox">${esc(code)}</div>
         <div class="syncbtns">
           <button class="act" id="copycode">Copy code</button>
@@ -1691,8 +1977,10 @@ function openSync(){
   $('#applycode').onclick=()=>{
     const v=$('#impcode').value.trim();
     if(!v){ $('#imperr').textContent='Paste a code first.'; return; }
-    try{ const n=importCode(v); closeSheet(); toast(n+' books restored'); }
-    catch(e){ $('#imperr').textContent=e.message; }
+    try{
+      Promise.resolve(importCode(v)).then(n=>{ closeSheet(); toast(n+' books restored'); })
+        .catch(e=>{ $('#imperr').textContent=e.message; });
+    }catch(e){ $('#imperr').textContent=e.message; }
   };
   $('#dlbackup').onclick=()=>{
     const blob=new Blob([backupBlob()],{type:'application/json'});
